@@ -1,0 +1,356 @@
+/* базовые стили */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+/* стили секций */
+section {
+  position: relative;
+  width: 100%;
+  overflow: visible;
+}
+
+/* общие стили заголовков */
+.section_title {
+  position: absolute;
+  font-size: 7.8125vw;
+  font-weight: 800;
+  line-height: 1.0123;
+  text-transform: uppercase;
+  color: #fd4e03;
+  z-index: 2;
+}
+
+/* дополнительные тексты */
+.section_text {
+  position: absolute;
+  font-size: 3.125vw;
+  font-weight: 800;
+  line-height: 1.0123;
+  color: #ffffff;
+  z-index: 2;
+}
+
+/* первый экран */
+.hero {
+  height: 97.7604vw;
+  background-color: #000000;
+}
+
+.hero_title {
+  position: absolute;
+  top: 4.0104vw;
+  left: 1.9271vw;
+  width: 60.5729vw;
+  font-size: 10.4167vw;
+  font-weight: 800;
+  line-height: 1.0123;
+  text-transform: uppercase;
+  color: #fd4e03;
+  z-index: 2;
+}
+
+/* спрайт трубы и облака */
+.pipe_sprite {
+  position: absolute;
+  top: 5.4688vw;
+  left: 35.8333vw;
+  width: 72.9167vw;
+  height: 91.1458vw;
+  background-image: url("../images/pipe-sprite.png");
+  background-size: 400% 300%;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+}
+
+/* общие стили стрелочек */
+.arrow {
+  position: absolute;
+  display: block;
+  height: 0.78125vw;
+  background-color: #ffffff;
+  transform-origin: left center;
+  z-index: 3;
+}
+
+.arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 2.2vw;
+  height: 2.2vw;
+  border-top: 0.78125vw solid #ffffff;
+  border-right: 0.78125vw solid #ffffff;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+/* первая стрелка */
+.arrow_first {
+  top: 55.0521vw;
+  left: 27.2396vw;
+  width: 33.7256vw;
+  transform: translateY(-50%) rotate(42.68deg);
+}
+
+/* вторая стрелка */
+.arrow_second {
+  top: 86.7708vw;
+  left: 37.8125vw;
+  width: 27.7386vw;
+  transform: translateY(-50%) rotate(156.66deg);
+}
+
+/* секция конвейеров */
+.pipe_transition {
+  height: 69.9479vw;
+}
+
+.conveyor {
+  position: absolute;
+  height: auto;
+}
+
+.conveyor_first {
+  top: 0;
+  left: 24.1667vw;
+  width: 75.8333vw;
+}
+
+.conveyor_second {
+  top: 35.7292vw;
+  left: 0;
+  width: 75.8333vw;
+}
+
+/* третья стрелка */
+.arrow_third {
+  top: 9.5313vw;
+  left: 3.125vw;
+  width: 26.5006vw;
+  transform: translateY(-50%) rotate(46.05deg);
+}
+
+/* четвертая стрелка */
+.arrow_fourth {
+  top: 42.9688vw;
+  left: 95.4688vw;
+  width: 33.1252vw;
+  transform: translateY(-50%) rotate(110.43deg);
+}
+
+/* секция стирки */
+.foam {
+  height: 116.9271vw;
+}
+
+.foam_title {
+  top: 0;
+  left: 3.125vw;
+  width: 38.1771vw;
+}
+
+.foam_text {
+  top: 29.1667vw;
+  left: 2.9167vw;
+  width: 31.7188vw;
+}
+
+/* стиральная машина */
+.washing_machine {
+  position: absolute;
+  top: 0.6771vw;
+  left: 4.14vw;
+  width: 98.09vw;
+  height: auto;
+}
+
+/* швабра */
+.mop {
+  position: absolute;
+  top: 53.62vw;
+  left: 43.24vw;
+  width: 112.64vw;
+  height: 140.16vw;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* пятая стрелка */
+.arrow_fifth {
+  top: 109.7396vw;
+  left: 53.1771vw;
+  width: 26.7445vw;
+  transform: translateY(-50%) rotate(55.07deg);
+}
+
+/* секция удаления пятен */
+.stain {
+  height: 112.2917vw;
+}
+
+.stain_title {
+  top: 0;
+  left: 3.125vw;
+  width: 77.3438vw;
+}
+
+.conveyor_third {
+  top: 66.25vw;
+  left: 22.1875vw;
+  width: 92.6042vw;
+}
+
+/* шестая стрелка */
+.arrow_sixth {
+  top: 37.6042vw;
+  left: 35.1042vw;
+  width: 26.1185vw;
+  transform: translateY(-50%) rotate(128.77deg);
+}
+
+/* седьмая стрелка */
+.arrow_seventh {
+  top: 70.3646vw;
+  left: 4.375vw;
+  width: 19.7552vw;
+  transform: translateY(-50%) rotate(60.46deg);
+}
+
+/* секция сушки */
+.fluff {
+  height: 106.3542vw;
+}
+
+.fluff_title {
+  top: 0;
+  left: 1.5625vw;
+  width: 72.7083vw;
+}
+
+/* вентилятор */
+.fan {
+  position: absolute;
+  top: 21.3021vw;
+  left: 8.2292vw;
+  width: 51.3021vw;
+  height: auto;
+}
+
+.conveyor_fourth {
+  top: 60.0521vw;
+  left: 0;
+  width: 92.6042vw;
+}
+
+/* восьмая стрелка */
+.arrow_eighth {
+  top: 15.8333vw;
+  left: 95.5208vw;
+  width: 27.3287vw;
+  transform: translateY(-50%) rotate(117.83deg);
+}
+
+/* секция упаковки */
+.cloud {
+  height: 90.2083vw;
+}
+
+.cloud_title {
+  top: 0;
+  left: 2.9688vw;
+  width: 77.6042vw;
+}
+
+.cloud_text {
+  top: 21.9271vw;
+  left: 3.3854vw;
+  width: 43.9583vw;
+}
+
+.conveyor_fifth {
+  top: 48.2292vw;
+  left: 7.0313vw;
+  width: 92.6042vw;
+}
+
+/* коробка */
+.cloud_box {
+  position: absolute;
+  top: 30.9896vw;
+  left: 39.4792vw;
+  width: 40.1563vw;
+  height: auto;
+  z-index: 1;
+}
+
+/* девятая стрелка */
+.arrow_ninth {
+  top: 6.8229vw;
+  left: 95.5208vw;
+  width: 21.1149vw;
+  transform: translateY(-50%) rotate(127.18deg);
+}
+
+/* подвал сайта */
+.footer {
+  position: relative;
+  width: 100%;
+  height: 21.9271vw;
+  border-top: 0.15625vw solid #ffffff;
+  background-color: #000000;
+  font-size: 3.6458vw;
+  font-weight: 800;
+  line-height: 1.0123;
+  overflow: hidden;
+}
+
+.footer_logo {
+  position: absolute;
+  top: 3.75vw;
+  left: 2.0313vw;
+  color: #ffffff;
+}
+
+.footer_text {
+  position: absolute;
+  top: 3.75vw;
+  left: 24.375vw;
+  color: #fd4e03;
+}
+
+.footer_link {
+  position: absolute;
+  top: 3.75vw;
+  left: 76.3542vw;
+  color: #ffffff;
+  z-index: 2;
+}
+
+.footer_image {
+  position: absolute;
+  top: 14.8438vw;
+  left: -9.4271vw;
+  width: 113.5417vw;
+  height: auto;
+}

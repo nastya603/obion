@@ -1,0 +1,49 @@
+/* адаптив для планшета */
+@media screen and (max-width: 768px) {
+  .arrow {
+    height: 1.3532vw;
+  }
+
+  .arrow::after {
+    border-width: 1.3532vw;
+    width: 3.5vw;
+    height: 3.5vw;
+  }
+
+  .arrow_first {
+    top: 59.2448vw;
+    left: 22.9167vw;
+    width: 40.4707vw;
+  }
+
+  .arrow_second {
+    top: 86.7188vw;
+    left: 36.8125vw;
+    width: 33.2863vw;
+  }
+}
+
+/* адаптив для телефона */
+@media screen and (max-width: 390px) {
+  .arrow {
+    height: 1.7201vw;
+  }
+
+  .arrow::after {
+    border-width: 1.7201vw;
+    width: 4.5vw;
+    height: 4.5vw;
+  }
+
+  .arrow_first {
+    top: 59.4872vw;
+    left: 25.3846vw;
+    width: 33.2067vw;
+  }
+
+  .arrow_second {
+    top: 86.1538vw;
+    left: 34.5641vw;
+    width: 27.3118vw;
+  }
+}
