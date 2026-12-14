@@ -1,0 +1,26 @@
+<svg width="1920" height="120" viewBox="0 0 1920 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_127_334)">
+<path d="M-128 0H0L-88 119.78H-216L-128 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M0 0H128L40 119.78H-88L0 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M128 0H256L168 119.78H40L128 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M256 0H384L296 119.78H168L256 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M384 0H512L424 119.78H296L384 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M512 0H640L552 119.78H424L512 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M640 0H768L680 119.78H552L640 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M768 0H896L808 119.78H680L768 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M896 0H1024L936 119.78H808L896 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1024 0H1152L1064 119.78H936L1024 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1152 0H1280L1192 119.78H1064L1152 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1280 0H1408L1320 119.78H1192L1280 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1408 0H1536L1448 119.78H1320L1408 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1536 0H1664L1576 119.78H1448L1536 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1664 0H1792L1704 119.78H1576L1664 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1792 0H1920L1832 119.78H1704L1792 0Z" fill="#FD4E03" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+<path d="M1920 0H2048L1960 119.78H1832L1920 0Z" fill="#0154FD" stroke-width="12" stroke-linejoin="round" stroke="black"/>
+</g>
+<defs>
+<clipPath id="clip0_127_334">
+<rect width="1920" height="119.78" fill="white"/>
+</clipPath>
+</defs>
+</svg>

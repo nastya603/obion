@@ -1,4 +1,5 @@
-/* базовые стили */
+/* Общие настройки */
+
 * {
   box-sizing: border-box;
 }
@@ -11,357 +12,480 @@ html {
 
 body {
   width: 100%;
-  margin: 0;
-  font-family: "Inter", Arial, Helvetica, sans-serif;
-  background-color: #000000;
-  color: #ffffff;
   overflow-x: hidden;
+  background: #000;
+  color: #fd4e03;
+  font-family: Inter, Arial, sans-serif;
+  font-weight: 800;
 }
 
-/* ограничение горизонтальной прокрутки */
 main {
+  position: relative;
   width: 100%;
-  overflow-x: hidden;
-  overflow-x: clip;
+  overflow: hidden;
+  isolation: isolate;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+section,
+.footer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
 }
 
 img {
   display: block;
+  height: auto;
 }
 
-/* стили секций */
-section {
-  position: relative;
-  width: 100%;
-  overflow: visible;
-}
-
-/* общие стили заголовков */
-.section_title {
+section > img,
+section > .sprite,
+section > h1,
+section > h2,
+section > p,
+.progress,
+.footer > * {
   position: absolute;
-  font-size: 7.8125vw;
-  font-weight: 800;
-  line-height: 1.0123;
-  text-transform: uppercase;
-  color: #fd4e03;
-  z-index: 2;
 }
 
-/* дополнительные тексты */
+/* Типографика */
+
+.hero_title,
+.section_title,
 .section_text {
-  position: absolute;
-  font-size: 3.125vw;
-  font-weight: 800;
+  z-index: 4;
   line-height: 1.0123;
-  color: #ffffff;
-  z-index: 2;
+  text-align: left;
 }
 
-/* первый экран */
-.hero {
-  height: 97.7604vw;
-  background-color: #000000;
+.hero_title,
+.section_title {
+  letter-spacing: -0.035em;
 }
 
-.hero_title {
-  position: absolute;
-  top: 4.0104vw;
-  left: 1.9271vw;
-  width: 60.5729vw;
-  font-size: 10.4167vw;
-  font-weight: 800;
-  line-height: 1.0123;
-  text-transform: uppercase;
-  color: #fd4e03;
-  z-index: 2;
+.section_text {
+  letter-spacing: -0.025em;
 }
 
-/* спрайт трубы и облака */
-.pipe_sprite {
-  position: absolute;
-  top: 5.4688vw;
-  left: 35.8333vw;
-  width: 72.9167vw;
-  height: 91.1458vw;
-  background-image: url("../images/pipe-sprite.png");
-  background-size: 400% 300%;
+/* Общие настройки спрайтов */
+
+.sprite {
+  aspect-ratio: 4 / 5;
   background-repeat: no-repeat;
+  background-size: 400% 300%;
   background-position: 0 0;
-}
-
-/* общие стили стрелочек */
-.arrow {
-  position: absolute;
-  display: block;
-  height: 0.78125vw;
-  background-color: #ffffff;
-  transform-origin: left center;
-  z-index: 3;
-}
-
-.arrow::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: 50%;
-  width: 2.2vw;
-  height: 2.2vw;
-  border-top: 0.78125vw solid #ffffff;
-  border-right: 0.78125vw solid #ffffff;
-  transform: translateY(-50%) rotate(45deg);
-}
-
-/* первая стрелка */
-.arrow_first {
-  top: 55.0521vw;
-  left: 27.2396vw;
-  width: 33.7256vw;
-  transform: translateY(-50%) rotate(42.68deg);
-}
-
-/* вторая стрелка */
-.arrow_second {
-  top: 86.7708vw;
-  left: 37.8125vw;
-  width: 27.7386vw;
-  transform: translateY(-50%) rotate(156.66deg);
-}
-
-/* секция конвейеров */
-.pipe_transition {
-  height: 69.9479vw;
-}
-
-.conveyor {
-  position: absolute;
-  height: auto;
-}
-
-.conveyor_first {
-  top: 0;
-  left: 24.1667vw;
-  width: 75.8333vw;
-}
-
-.conveyor_second {
-  top: 35.7292vw;
-  left: 0;
-  width: 75.8333vw;
-}
-
-/* третья стрелка */
-.arrow_third {
-  top: 9.5313vw;
-  left: 3.125vw;
-  width: 26.5006vw;
-  transform: translateY(-50%) rotate(46.05deg);
-}
-
-/* четвертая стрелка */
-.arrow_fourth {
-  top: 42.9688vw;
-  left: 95.4688vw;
-  width: 33.1252vw;
-  transform: translateY(-50%) rotate(110.43deg);
-}
-
-/* секция стирки */
-.foam {
-  height: 116.9271vw;
-}
-
-.foam_title {
-  top: 0;
-  left: 3.125vw;
-  width: 38.1771vw;
-}
-
-.foam_text {
-  top: 29.1667vw;
-  left: 2.9167vw;
-  width: 31.7188vw;
-}
-
-/* стиральная машина */
-.washing_machine {
-  position: absolute;
-  top: 0.6771vw;
-  left: 4.14vw;
-  width: 98.09vw;
-  height: auto;
-}
-
-/* швабра */
-.mop {
-  position: absolute;
-  top: 53.62vw;
-  left: 43.24vw;
-  width: 112.64vw;
-  height: 140.16vw;
-  object-fit: contain;
-  object-position: left center;
-}
-
-/* пятая стрелка */
-.arrow_fifth {
-  top: 109.7396vw;
-  left: 53.1771vw;
-  width: 26.7445vw;
-  transform: translateY(-50%) rotate(55.07deg);
-}
-
-/* секция удаления пятен */
-.stain {
-  height: 112.2917vw;
-}
-
-.stain_title {
-  top: 0;
-  left: 3.125vw;
-  width: 77.3438vw;
-}
-
-.conveyor_third {
-  top: 66.25vw;
-  left: 22.1875vw;
-  width: 92.6042vw;
-}
-
-/* шестая стрелка */
-.arrow_sixth {
-  top: 37.6042vw;
-  left: 35.1042vw;
-  width: 26.1185vw;
-  transform: translateY(-50%) rotate(128.77deg);
-}
-
-/* седьмая стрелка */
-.arrow_seventh {
-  top: 70.3646vw;
-  left: 4.375vw;
-  width: 19.7552vw;
-  transform: translateY(-50%) rotate(60.46deg);
-}
-
-/* секция сушки */
-.fluff {
-  height: 106.3542vw;
-}
-
-.fluff_title {
-  top: 0;
-  left: 1.5625vw;
-  width: 72.7083vw;
-}
-
-/* вентилятор */
-.fan {
-  position: absolute;
-  top: 21.3021vw;
-  left: 8.2292vw;
-  width: 51.3021vw;
-  height: auto;
-}
-
-.conveyor_fourth {
-  top: 60.0521vw;
-  left: 0;
-  width: 92.6042vw;
-}
-
-/* восьмая стрелка */
-.arrow_eighth {
-  top: 15.8333vw;
-  left: 95.5208vw;
-  width: 27.3287vw;
-  transform: translateY(-50%) rotate(117.83deg);
-}
-
-/* секция упаковки */
-.cloud {
-  height: 90.2083vw;
-}
-
-.cloud_title {
-  top: 0;
-  left: 2.9688vw;
-  width: 77.6042vw;
-}
-
-.cloud_text {
-  top: 21.9271vw;
-  left: 3.3854vw;
-  width: 43.9583vw;
-}
-
-.conveyor_fifth {
-  top: 48.2292vw;
-  left: 7.0313vw;
-  width: 92.6042vw;
-}
-
-/* коробка */
-.cloud_box {
-  position: absolute;
-  top: 30.9896vw;
-  left: 39.4792vw;
-  width: 40.1563vw;
-  height: auto;
   z-index: 1;
 }
 
-/* девятая стрелка */
-.arrow_ninth {
-  top: 6.8229vw;
-  left: 95.5208vw;
-  width: 21.1149vw;
-  transform: translateY(-50%) rotate(127.18deg);
+.static_art {
+  display: none;
 }
 
-/* подвал сайта */
-.footer {
-  position: relative;
-  width: 100%;
-  height: 21.9271vw;
-  border-top: 0.15625vw solid #ffffff;
-  background-color: #000000;
-  font-size: 3.6458vw;
-  font-weight: 800;
-  line-height: 1.0123;
-  overflow: hidden;
-}
-
-.footer_logo {
-  position: absolute;
-  top: 3.75vw;
-  left: 2.0313vw;
-  color: #ffffff;
-}
-
-.footer_text {
-  position: absolute;
-  top: 3.75vw;
-  left: 24.375vw;
-  color: #fd4e03;
-}
-
-.footer_link {
-  position: absolute;
-  top: 3.75vw;
-  left: 76.3542vw;
-  color: #ffffff;
+.diagnostics,
+.cloud_speed,
+.bubbles,
+.particles,
+.air_left,
+.air_right,
+.quality_check {
   z-index: 2;
 }
 
-.footer_image {
+.final_belt {
+  z-index: 0;
+}
+
+.box_sprite {
+  clip-path: inset(0 0 11% 0);
+}
+
+.stamp_sprite {
+  clip-path: inset(0 23% 0 23%);
+  z-index: 2;
+}
+
+.mobile_space,
+.mobile_break {
+  display: none;
+}
+
+/* Индикаторы этапов очистки */
+
+.progress {
+  display: flex;
+  gap: 3%;
+  z-index: 4;
+}
+
+.progress span {
+  flex: 1;
+  background: #0154fd;
+  border-radius: 100px;
+}
+
+.progress_one span:nth-child(-n + 1),
+.progress_two span:nth-child(-n + 2),
+.progress_three span:nth-child(-n + 3),
+.progress_four span:nth-child(-n + 4),
+.progress_five span {
+  background: #fd4e03;
+}
+
+/* Длинная стрелка с цветовым импульсом */
+
+.route {
   position: absolute;
-  top: 14.8438vw;
-  left: -9.4271vw;
-  width: 113.5417vw;
-  height: auto;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #ffffff 39%,
+    #fd4e03 45%,
+    #0154fd 50%,
+    #fd4e03 55%,
+    #ffffff 61%,
+    #ffffff 100%
+  );
+
+  background-size: 100% 200%;
+  background-position: 0 100%;
+
+  -webkit-mask: url("../images/route-desktop.svg") center top / 100% 100%
+    no-repeat;
+  mask: url("../images/route-desktop.svg") center top / 100% 100% no-repeat;
+  mask-mode: luminance;
+}
+
+/* Высота экранов — компьютер 1920 */
+
+.hero {
+  height: 87.34375vw;
+}
+
+.pipe_transition {
+  height: 70.3125vw;
+}
+
+.foam {
+  height: 95.3125vw;
+}
+
+.stain {
+  height: 108.541667vw;
+}
+
+.fluff {
+  height: 113.229167vw;
+}
+
+.cloud {
+  height: 102.8125vw;
+}
+
+.footer {
+  height: 15.104167vw;
+}
+
+/* Первый экран */
+
+.hero_title {
+  left: 4.166667vw;
+  top: 4.010417vw;
+  width: 60.572917vw;
+  font-size: 10.416667vw;
+}
+
+.pipe {
+  left: 36.875vw;
+  top: 11.979167vw;
+  width: 70.833333vw;
+}
+
+.hero_cloud {
+  left: 58.958333vw;
+  top: 8.802083vw;
+  width: 26.666667vw;
+}
+
+.diagnostics {
+  left: 5.729167vw;
+  top: 51.041667vw;
+  width: 20.3125vw;
+}
+
+.pipe_sprite {
+  left: 31.25vw;
+  top: 3.385417vw;
+  width: 70.833333vw;
+}
+
+/* Конвейеры */
+
+.belt_upper {
+  left: 19.791667vw;
+  top: 13.020833vw;
+  width: 66.666667vw;
+}
+
+.belt_lower {
+  left: 4.166667vw;
+  top: 42.708333vw;
+  width: 66.666667vw;
+}
+
+.travel_upper {
+  left: 49.479167vw;
+  top: 8.854167vw;
+  width: 14.583333vw;
+}
+
+.travel_lower {
+  left: 17.1875vw;
+  top: 38.541667vw;
+  width: 14.583333vw;
+}
+
+.cloud_speed {
+  left: 74.479167vw;
+  top: 40.625vw;
+  width: 13.541667vw;
+}
+
+.conveyor_sprite {
+  left: 3.125vw;
+  top: -7.552083vw;
+  width: 66.666667vw;
+}
+
+/* Стирка */
+
+.foam_title {
+  left: 51.5625vw;
+  top: 6.25vw;
+  width: 44.270833vw;
+  font-size: 6.770833vw;
+}
+
+.foam_text {
+  left: 53.125vw;
+  top: 31.25vw;
+  width: 35.9375vw;
+  font-size: 3.125vw;
+}
+
+.washing_machine {
+  left: 4.166667vw;
+  top: 7.8125vw;
+  width: 58.333333vw;
+}
+
+.washer_sprite {
+  left: -7.1875vw;
+  top: -5.208333vw;
+  width: 74.791667vw;
+}
+
+.bubbles {
+  left: 68.75vw;
+  top: 49.479167vw;
+  width: 17.1875vw;
+}
+
+/* Удаление пятен */
+
+.stain_title {
+  left: 37.5vw;
+  top: 6.25vw;
+  width: 51.5625vw;
+  font-size: 7.8125vw;
+}
+
+.stain_belt {
+  left: 4.166667vw;
+  top: 75.520833vw;
+  width: 83.333333vw;
+}
+
+.mop {
+  left: 81.791667vw;
+  top: 6.822917vw;
+  width: 32.291667vw;
+}
+
+.stain_cloud {
+  left: 44.270833vw;
+  top: 67.708333vw;
+  width: 18.229167vw;
+}
+
+.mop_sprite {
+  left: 6.25vw;
+  top: 9.114583vw;
+  width: 72.916667vw;
+}
+
+.particles {
+  left: 5.208333vw;
+  top: 37.5vw;
+  width: 20.3125vw;
+}
+
+/* Сушка */
+
+.fluff_title {
+  left: 4.166667vw;
+  top: 6.25vw;
+  width: 84.895833vw;
+  font-size: 7.8125vw;
+}
+
+.fluff_belt {
+  left: 4.166667vw;
+  top: 72.395833vw;
+  width: 84.895833vw;
+}
+
+.fan {
+  left: 8.229167vw;
+  top: 35.104167vw;
+  width: 49.479167vw;
+}
+
+.fluff_cloud {
+  left: 62.5vw;
+  top: 64.583333vw;
+  width: 18.229167vw;
+}
+
+.fan_sprite {
+  left: 1.354167vw;
+  top: 3.645833vw;
+  width: 73.958333vw;
+}
+
+.air_left {
+  left: 58.333333vw;
+  top: 33.854167vw;
+  width: 17.708333vw;
+}
+
+.air_right {
+  left: 78.125vw;
+  top: 33.854167vw;
+  width: 12.5vw;
+}
+
+/* Упаковка */
+
+.cloud_title {
+  left: 4.166667vw;
+  top: 6.25vw;
+  width: 91.666667vw;
+  font-size: 7.8125vw;
+}
+
+.cloud_text {
+  left: 4.166667vw;
+  top: 23.958333vw;
+  width: 84.895833vw;
+  font-size: 3.125vw;
+}
+
+.cloud_box {
+  left: 29.166667vw;
+  top: 39.583333vw;
+  width: 40.625vw;
+}
+
+.final_cloud {
+  left: 39.583333vw;
+  top: 33.854167vw;
+  width: 20.3125vw;
+}
+
+.box_sprite {
+  left: 23.125vw;
+  top: 15.104167vw;
+  width: 50.520833vw;
+}
+
+.final_belt {
+  left: 4.166667vw;
+  top: 69.270833vw;
+  width: 84.895833vw;
+}
+
+.stamp {
+  left: 4.166667vw;
+  top: 32.291667vw;
+  width: 16.145833vw;
+}
+
+.stamp_sprite {
+  left: -2.8125vw;
+  top: 28.125vw;
+  width: 30.208333vw;
+}
+
+.quality_check {
+  left: 74.479167vw;
+  top: 46.875vw;
+  width: 13.020833vw;
+}
+
+/* Футер */
+
+.footer {
+  border-top: 1px solid #fd4e03;
+}
+
+.footer_logo {
+  left: 4.166667vw;
+  top: 1.5625vw;
+  width: 20vw;
+  font-size: 2.5vw;
+}
+
+.footer_text {
+  left: 22vw;
+  top: 1.5625vw;
+  width: 55vw;
+  font-size: 2.5vw;
+  text-align: center;
+}
+
+.footer_link {
+  left: 72.833333vw;
+  top: 1.5625vw;
+  width: 23vw;
+  font-size: 2.5vw;
+  color: inherit;
+  text-decoration: none;
+  text-align: right;
+}
+
+.footer_link:hover {
+  color: #0154fd;
+}
+
+.footer_image {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Расположение индикаторов */
+
+.progress {
+  left: 4.166667vw;
+  top: 1.197917vw;
+  width: 16.041667vw;
+  height: 1.875vw;
+}
+
+.progress_one {
+  top: 6.40625vw;
 }

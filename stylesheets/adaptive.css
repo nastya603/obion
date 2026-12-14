@@ -1,49 +1,601 @@
-/* адаптив для планшета */
-@media screen and (max-width: 768px) {
-  .arrow {
-    height: 1.3532vw;
+/* Планшет — макет 768 */
+
+@media (max-width: 1023px) {
+  .hero {
+    height: 97.760417vw;
   }
 
-  .arrow::after {
-    border-width: 1.3532vw;
-    width: 3.5vw;
-    height: 3.5vw;
+  .pipe_transition {
+    height: 74.21875vw;
   }
 
-  .arrow_first {
-    top: 59.2448vw;
-    left: 22.9167vw;
-    width: 40.4707vw;
+  .foam {
+    height: 85.286458vw;
   }
 
-  .arrow_second {
-    top: 86.7188vw;
-    left: 36.8125vw;
-    width: 33.2863vw;
+  .stain {
+    height: 122.786458vw;
+  }
+
+  .fluff {
+    height: 125.390625vw;
+  }
+
+  .cloud {
+    height: 113.671875vw;
+  }
+
+  .footer {
+    height: 17.317708vw;
+  }
+
+  /* Первый экран */
+
+  .hero_title {
+    left: 4.166667vw;
+    top: 4.010417vw;
+    width: 60.572917vw;
+    font-size: 10.416667vw;
+  }
+
+  .pipe {
+    left: 36.875vw;
+    top: 13.28125vw;
+    width: 70.833333vw;
+  }
+
+  .hero_cloud {
+    left: 58.958333vw;
+    top: 10.104167vw;
+    width: 26.666667vw;
+  }
+
+  .diagnostics {
+    left: 5.729167vw;
+    top: 52.604167vw;
+    width: 20.182292vw;
+  }
+
+  .pipe_sprite {
+    left: 31.25vw;
+    top: 3.645833vw;
+    width: 70.833333vw;
+  }
+
+  /* Конвейеры */
+
+  .belt_upper {
+    left: 20.3125vw;
+    top: 16.145833vw;
+    width: 67.708333vw;
+  }
+
+  .belt_lower {
+    left: 4.166667vw;
+    top: 45.3125vw;
+    width: 67.708333vw;
+  }
+
+  .travel_upper {
+    left: 49.479167vw;
+    top: 11.458333vw;
+    width: 14.322917vw;
+  }
+
+  .travel_lower {
+    left: 18.229167vw;
+    top: 40.625vw;
+    width: 14.322917vw;
+  }
+
+  .conveyor_sprite {
+    left: 2.083333vw;
+    top: -6.770833vw;
+    width: 67.708333vw;
+  }
+
+  /* Стирка */
+
+  .foam_title {
+    left: 46.875vw;
+    top: 8.463542vw;
+    width: 44.791667vw;
+    font-size: 8.333333vw;
+  }
+
+  .foam_text {
+    left: 50.78125vw;
+    top: 37.109375vw;
+    width: 40.885417vw;
+    font-size: 3.385417vw;
+  }
+
+  .washing_machine {
+    left: 4.166667vw;
+    top: 9.114583vw;
+    width: 45.572917vw;
+  }
+
+  .washer_sprite {
+    left: -4.557292vw;
+    top: -3.645833vw;
+    width: 59.244792vw;
+  }
+
+  .bubbles {
+    left: 70.3125vw;
+    top: 50.78125vw;
+    width: 14.322917vw;
+  }
+
+  /* Удаление пятен */
+
+  .stain_title {
+    left: 4.166667vw;
+    top: 7.8125vw;
+    width: 87.5vw;
+    font-size: 8.333333vw;
+  }
+
+  .stain_belt {
+    left: 4.166667vw;
+    top: 87.239583vw;
+    width: 87.5vw;
+  }
+
+  .mop {
+    left: 70.989583vw;
+    top: 18.645833vw;
+    width: 31.25vw;
+  }
+
+  .stain_cloud {
+    left: 35.15625vw;
+    top: 79.427083vw;
+    width: 19.53125vw;
+  }
+
+  .mop_sprite {
+    left: 2.34375vw;
+    top: 16.276042vw;
+    width: 78.125vw;
+  }
+
+  /* Сушка */
+
+  .fluff_title {
+    left: 4.166667vw;
+    top: 9.114583vw;
+    width: 87.5vw;
+    font-size: 8.333333vw;
+  }
+
+  .fluff_belt {
+    left: 4.166667vw;
+    top: 89.84375vw;
+    width: 87.5vw;
+  }
+
+  .fan {
+    left: 8.203125vw;
+    top: 49.348958vw;
+    width: 53.385417vw;
+  }
+
+  .fluff_cloud {
+    left: 63.802083vw;
+    top: 82.03125vw;
+    width: 16.927083vw;
+  }
+
+  .fan_sprite {
+    left: 1.5625vw;
+    top: 14.322917vw;
+    width: 81.380208vw;
+  }
+
+  .air_left {
+    left: 69.010417vw;
+    top: 45.572917vw;
+    width: 16.927083vw;
+  }
+
+  /* Упаковка */
+
+  .cloud_title {
+    left: 4.166667vw;
+    top: 9.114583vw;
+    width: 91.666667vw;
+    font-size: 8.333333vw;
+  }
+
+  .cloud_text {
+    left: 4.166667vw;
+    top: 28.645833vw;
+    width: 87.5vw;
+    font-size: 3.385417vw;
+  }
+
+  .cloud_box {
+    left: 28.645833vw;
+    top: 46.875vw;
+    width: 41.666667vw;
+  }
+
+  .final_cloud {
+    left: 39.713542vw;
+    top: 41.015625vw;
+    width: 19.53125vw;
+  }
+
+  .box_sprite {
+    left: 23.567708vw;
+    top: 22.135417vw;
+    width: 52.083333vw;
+  }
+
+  .final_belt {
+    left: 4.166667vw;
+    top: 78.125vw;
+    width: 87.5vw;
+  }
+
+  .stamp {
+    left: 4.166667vw;
+    top: 36.458333vw;
+    width: 18.880208vw;
+  }
+
+  .stamp_sprite {
+    left: -3.90625vw;
+    top: 31.25vw;
+    width: 35.15625vw;
+  }
+
+  .quality_check {
+    left: 76.822917vw;
+    top: 57.291667vw;
+    width: 11.71875vw;
+  }
+
+  /* Футер */
+
+  .footer_logo {
+    left: 4.166667vw;
+    top: 3.90625vw;
+    width: 20vw;
+    font-size: 2.864583vw;
+  }
+
+  .footer_text {
+    left: 22.005208vw;
+    top: 3.90625vw;
+    width: 55vw;
+    font-size: 2.864583vw;
+  }
+
+  .footer_link {
+    left: 72.838542vw;
+    top: 3.90625vw;
+    width: 22.994792vw;
+    font-size: 2.864583vw;
+  }
+
+  .progress {
+    left: 4.166667vw;
+    top: 1.367188vw;
+    width: 19.401042vw;
+    height: 1.5625vw;
+  }
+
+  .progress_one {
+    top: 7.617188vw;
+  }
+
+  /* Скрываем лишнюю графику */
+
+  .cloud_speed,
+  .particles,
+  .air_right {
+    display: none;
+  }
+
+  /* Стрелка планшета */
+
+  .route {
+    -webkit-mask-image: url("../images/route-tablet.svg");
+    mask-image: url("../images/route-tablet.svg");
   }
 }
 
-/* адаптив для телефона */
-@media screen and (max-width: 390px) {
-  .arrow {
-    height: 1.7201vw;
+/* Телефон — макет 390 */
+
+@media (max-width: 599px) {
+  .hero {
+    height: 97.760417vw;
   }
 
-  .arrow::after {
-    border-width: 1.7201vw;
-    width: 4.5vw;
-    height: 4.5vw;
+  .pipe_transition {
+    height: 69.487179vw;
   }
 
-  .arrow_first {
-    top: 59.4872vw;
-    left: 25.3846vw;
-    width: 33.2067vw;
+  .foam {
+    height: 154.615385vw;
   }
 
-  .arrow_second {
-    top: 86.1538vw;
-    left: 34.5641vw;
-    width: 27.3118vw;
+  .stain {
+    height: 130.512821vw;
+  }
+
+  .fluff {
+    height: 120.512821vw;
+  }
+
+  .cloud {
+    height: 135.641026vw;
+  }
+
+  .footer {
+    height: 30.769231vw;
+  }
+
+  /* Первый экран */
+
+  .hero_title {
+    left: 5.128205vw;
+    top: 4vw;
+    width: 60.564103vw;
+    font-size: 10.416667vw;
+  }
+
+  .pipe {
+    left: 36.871795vw;
+    top: 13.410256vw;
+    width: 70.846154vw;
+  }
+
+  .hero_cloud {
+    left: 58.948718vw;
+    top: 10.25641vw;
+    width: 26.666667vw;
+  }
+
+  .diagnostics {
+    left: 5.897436vw;
+    top: 52.307692vw;
+    width: 26.153846vw;
+  }
+
+  .pipe_sprite {
+    left: 31.282051vw;
+    top: 3.589744vw;
+    width: 70.769231vw;
+  }
+
+  /* Один конвейер */
+
+  .belt_upper {
+    left: 5.128205vw;
+    top: 31.282051vw;
+    width: 89.74359vw;
+  }
+
+  .travel_upper {
+    left: 38.461538vw;
+    top: 21.538462vw;
+    width: 25.641026vw;
+  }
+
+  /* Стирка */
+
+  .foam_title {
+    left: 5.128205vw;
+    top: 11.794872vw;
+    width: 89.74359vw;
+    font-size: 8.717949vw;
+  }
+
+  .foam_text {
+    left: 5.128205vw;
+    top: 33.333333vw;
+    width: 89.74359vw;
+    font-size: 4.615385vw;
+  }
+
+  .washing_machine {
+    left: 15.384615vw;
+    top: 48.717949vw;
+    width: 69.230769vw;
+  }
+
+  .washer_sprite {
+    left: 0.25641vw;
+    top: 25.641026vw;
+    width: 99.487179vw;
+  }
+
+  /* Удаление пятен */
+
+  .stain_title {
+    left: 5.128205vw;
+    top: 11.794872vw;
+    width: 89.74359vw;
+    font-size: 8.717949vw;
+  }
+
+  .stain_belt {
+    left: 5.128205vw;
+    top: 92.307692vw;
+    width: 89.74359vw;
+  }
+
+  .mop {
+    left: 73.230769vw;
+    top: 24.794872vw;
+    width: 30.769231vw;
+  }
+
+  .stain_cloud {
+    left: 33.333333vw;
+    top: 82.051282vw;
+    width: 23.076923vw;
+  }
+
+  /* Сушка */
+
+  .fluff_title {
+    left: 5.128205vw;
+    top: 11.794872vw;
+    width: 89.74359vw;
+    font-size: 8.717949vw;
+  }
+
+  .fluff_belt {
+    left: 5.128205vw;
+    top: 82.307692vw;
+    width: 89.74359vw;
+  }
+
+  .fan {
+    left: 8.205128vw;
+    top: 39.487179vw;
+    width: 56.410256vw;
+  }
+
+  .fluff_cloud {
+    left: 66.666667vw;
+    top: 71.538462vw;
+    width: 23.076923vw;
+  }
+
+  .fan_sprite {
+    left: 1.538462vw;
+    top: -1.025641vw;
+    width: 89.74359vw;
+  }
+
+  /* Упаковка */
+
+  .cloud_title {
+    left: 5.128205vw;
+    top: 11.794872vw;
+    width: 89.74359vw;
+    font-size: 8.717949vw;
+  }
+
+  .cloud_text {
+    left: 5.128205vw;
+    top: 33.333333vw;
+    width: 89.74359vw;
+    font-size: 4.615385vw;
+  }
+
+  .cloud_box {
+    left: 25.641026vw;
+    top: 61.538462vw;
+    width: 48.717949vw;
+  }
+
+  .final_cloud {
+    left: 38.461538vw;
+    top: 50vw;
+    width: 23.076923vw;
+  }
+
+  .box_sprite {
+    left: 19.74359vw;
+    top: 33.333333vw;
+    width: 60.512821vw;
+  }
+
+  .final_belt {
+    left: 5.128205vw;
+    top: 97.435897vw;
+    width: 89.74359vw;
+  }
+
+  .quality_check {
+    left: 72.923077vw;
+    top: 39.589744vw;
+    width: 15.102564vw;
+  }
+
+  /* Футер */
+
+  .footer_logo {
+    left: 5.128205vw;
+    top: 5.128205vw;
+    width: 30.769231vw;
+    font-size: 4.615385vw;
+  }
+
+  .footer_text {
+    left: 5.128205vw;
+    top: 14.102564vw;
+    width: 89.74359vw;
+    font-size: 4.615385vw;
+    text-align: left;
+  }
+
+  .footer_link {
+    left: 58.974359vw;
+    top: 5.128205vw;
+    width: 35.897436vw;
+    font-size: 4.615385vw;
+  }
+
+  .progress {
+    left: 5.128205vw;
+    top: 1.794872vw;
+    width: 29.487179vw;
+    height: 1.794872vw;
+  }
+
+  .progress_one {
+    top: 10vw;
+  }
+
+  /* Переносы текста */
+
+  .wide_break,
+  .wide_space {
+    display: none;
+  }
+
+  .mobile_space,
+  .mobile_break {
+    display: inline;
+  }
+
+  /* Скрываем лишние элементы */
+
+  .bubbles,
+  .air_left,
+  .air_right,
+  .stamp_sprite,
+  .stamp,
+  .mop_sprite,
+  .conveyor_sprite {
+    display: none;
+  }
+
+  .belt_upper,
+  .travel_upper,
+  .stain_belt,
+  .mop,
+  .stain_cloud {
+    display: block;
+  }
+
+  .belt_lower,
+  .travel_lower {
+    display: none;
+  }
+
+  /* Стрелка телефона */
+
+  .route {
+    -webkit-mask-image: url("../images/route-mobile.svg");
+    mask-image: url("../images/route-mobile.svg");
   }
 }

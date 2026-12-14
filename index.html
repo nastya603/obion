@@ -3,134 +3,193 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>OBION</title>
+    <title>OBION — облачная химчистка</title>
     <link rel="stylesheet" href="stylesheets/style.css" />
   </head>
-
   <body>
     <main>
-      <!-- первый экран -->
+      <!-- Единый маршрут облака -->
+      <div class="route" aria-hidden="true"></div>
+
+      <!-- Первый экран -->
       <section class="hero" id="hero">
-        <h1 class="hero_title">
-          ХМУРЫМ<br />
-          ТОЖЕ<br />
-          РАДЫ
-        </h1>
+        <h1 class="hero_title">ХМУРЫМ<br />ТОЖЕ<br />РАДЫ</h1>
 
-        <div class="pipe_sprite"></div>
+        <div
+          class="sprite pipe_sprite"
+          role="img"
+          aria-label="Облако падает в трубу"
+        ></div>
 
-        <span class="arrow arrow_first"></span>
-        <span class="arrow arrow_second"></span>
+        <img class="static_art pipe" src="images/pipe.svg" alt="" />
+        <img class="static_art hero_cloud" src="images/cloud-gray.svg" alt="" />
+        <img
+          class="diagnostics"
+          src="images/diagnostics.svg"
+          alt="Входная диагностика"
+        />
       </section>
 
-      <!-- конвейеры -->
-      <section class="pipe_transition">
-        <img
-          class="conveyor conveyor_first"
-          src="images/conveyor.png"
-          alt="Конвейер"
-        />
+      <!-- Конвейеры -->
+      <section class="pipe_transition" aria-label="Транспортировка облака">
+        <div class="progress progress_one" aria-label="Этап 1 из 5">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
 
-        <img
-          class="conveyor conveyor_second"
-          src="images/conveyor.png"
-          alt="Конвейер"
-        />
+        <div
+          class="sprite conveyor_sprite"
+          role="img"
+          aria-label="Облако движется по конвейерам"
+        ></div>
 
-        <span class="arrow arrow_third"></span>
-        <span class="arrow arrow_fourth"></span>
+        <img class="static_art belt_upper" src="images/conveyor.svg" alt="" />
+        <img class="static_art belt_lower" src="images/conveyor.svg" alt="" />
+        <img
+          class="static_art travel_upper"
+          src="images/cloud-conveyor.svg"
+          alt=""
+        />
+        <img
+          class="static_art travel_lower"
+          src="images/cloud-conveyor.svg"
+          alt=""
+        />
+        <img class="cloud_speed" src="images/cloud-speed.svg" alt="" />
       </section>
 
-      <!-- стирка облака -->
+      <!-- Стирка -->
       <section class="foam">
+        <div class="progress progress_two" aria-label="Этап 2 из 5">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
         <h2 class="section_title foam_title">
-          ДАЛЬШЕ<br />
-          БУДЕТ<br />
-          ПЕНЕЕ
+          ДАЛЬШЕ<span class="wide_break"><br /></span
+          ><span class="mobile_space"> </span>БУДЕТ<br />ПЕНЕЕ
         </h2>
 
         <p class="section_text foam_text">
-          Смываем все,<br />
-          кроме характера.
+          Смываем все,<span class="wide_break"><br /></span
+          ><span class="mobile_space"> </span>кроме характера.
         </p>
 
+        <div
+          class="sprite washer_sprite"
+          role="img"
+          aria-label="Облако стирается в барабане"
+        ></div>
+
         <img
-          class="washing_machine"
-          src="images/washing-machine.png"
-          alt="Стиральная машина"
+          class="static_art washing_machine"
+          src="images/washing-machine.svg"
+          alt=""
         />
-
-        <img class="mop" src="images/mop.png" alt="Швабра" />
-
-        <span class="arrow arrow_fifth"></span>
+        <img class="bubbles" src="images/bubbles.svg" alt="" />
       </section>
 
-      <!-- удаление пятен -->
+      <!-- Удаление пятен -->
       <section class="stain">
+        <div class="progress progress_three" aria-label="Этап 3 из 5">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
         <h2 class="section_title stain_title">
-          ПЯТНО,<br />
-          ТВОЕ ВРЕМЯ<br />
-          ВЫШЛО
+          ПЯТНО,<span class="wide_break"><br /></span
+          ><span class="mobile_space"> </span>ТВОЕ<span class="mobile_break"
+            ><br /></span
+          ><span class="wide_space"> </span>ВРЕМЯ<span class="wide_break"
+            ><br /></span
+          ><span class="mobile_space"> </span>ВЫШЛО
         </h2>
 
-        <img
-          class="conveyor conveyor_third"
-          src="images/conveyor.png"
-          alt="Конвейер"
-        />
+        <div
+          class="sprite mop_sprite"
+          role="img"
+          aria-label="Швабра очищает облако"
+        ></div>
 
-        <span class="arrow arrow_sixth"></span>
-        <span class="arrow arrow_seventh"></span>
+        <img class="static_art stain_belt" src="images/conveyor.svg" alt="" />
+        <img class="static_art mop" src="images/mop.svg" alt="" />
+        <img
+          class="static_art stain_cloud"
+          src="images/cloud-gray.svg"
+          alt=""
+        />
+        <img class="particles" src="images/particles.svg" alt="" />
       </section>
 
-      <!-- сушка облака -->
+      <!-- Сушка -->
       <section class="fluff">
-        <h2 class="section_title fluff_title">
-          ПУШИСТОСТЬ<br />
-          ПОД КОНТРОЛЕМ
-        </h2>
+        <div class="progress progress_four" aria-label="Этап 4 из 5">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
 
-        <img class="fan" src="images/fan.png" alt="Вентилятор" />
+        <h2 class="section_title fluff_title">ПУШИСТОСТЬ<br />ПОД КОНТРОЛЕМ</h2>
 
+        <div
+          class="sprite fan_sprite"
+          role="img"
+          aria-label="Вентилятор сушит облако"
+        ></div>
+
+        <img class="static_art fluff_belt" src="images/conveyor.svg" alt="" />
+        <img class="static_art fan" src="images/fan.svg" alt="" />
         <img
-          class="conveyor conveyor_fourth"
-          src="images/conveyor.png"
-          alt="Конвейер"
+          class="static_art fluff_cloud"
+          src="images/cloud-white.svg"
+          alt=""
         />
-
-        <span class="arrow arrow_eighth"></span>
+        <img class="air_left" src="images/air-left.svg" alt="" />
+        <img class="air_right" src="images/air-right.svg" alt="" />
       </section>
 
-      <!-- упаковка облака -->
+      <!-- Упаковка -->
       <section class="cloud">
+        <div class="progress progress_five" aria-label="Этап 5 из 5">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
         <h2 class="section_title cloud_title">
-          ОСТОРОЖНО,<br />
-          ВНУТРИ - ОБЛАКО
+          ОСТОРОЖНО,<br />ВНУТРИ — ОБЛАКО
         </h2>
 
         <p class="section_text cloud_text">Чистое. Пушистое. Ваше.</p>
 
+        <div
+          class="sprite box_sprite"
+          role="img"
+          aria-label="Чистое облако упаковывается в коробку"
+        ></div>
+
+        <img class="static_art cloud_box" src="images/box.svg" alt="" />
         <img
-          class="conveyor conveyor_fifth"
-          src="images/conveyor.png"
-          alt="Конвейер"
+          class="static_art final_cloud"
+          src="images/cloud-white.svg"
+          alt=""
         />
+        <img class="final_belt" src="images/conveyor.svg" alt="" />
 
-        <img class="cloud_box" src="images/box.png" alt="Коробка для облака" />
+        <div
+          class="sprite stamp_sprite"
+          role="img"
+          aria-label="Штамп OBION на чеке"
+        ></div>
 
-        <span class="arrow arrow_ninth"></span>
+        <img class="static_art stamp" src="images/stamp.svg" alt="" />
+        <img
+          class="quality_check"
+          src="images/quality-check.svg"
+          alt="Контроль качества пройден"
+        />
       </section>
     </main>
 
-    <!-- подвал сайта -->
+    <!-- Футер -->
     <footer class="footer">
       <p class="footer_logo">OBION</p>
-
       <p class="footer_text">ОЧИЩЕНИЕ ЗАВЕРШЕНО</p>
-
-      <a class="footer_link" href="#hero"> К НАЧАЛУ↑ </a>
-
-      <img class="footer_image" src="images/footer.png" alt="" />
+      <a class="footer_link" href="#hero">К НАЧАЛУ↑</a>
+      <img class="footer_image" src="images/footer.svg" alt="" />
     </footer>
   </body>
 </html>
