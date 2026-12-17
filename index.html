@@ -4,6 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OBION — облачная химчистка</title>
+    <link
+      rel="preload"
+      as="image"
+      href="images/pipe-sprite.svg"
+      media="(min-width: 1024px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="images/pipe-tablet-sprite.svg"
+      media="(min-width: 600px) and (max-width: 1023px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="images/pipe-mobile-sprite.svg"
+      media="(max-width: 599px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="images/conveyor-sprite.svg"
+      media="(min-width: 600px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="images/conveyor-mobile-sprite.svg"
+      media="(max-width: 599px)"
+    />
+    <link rel="preload" as="image" href="images/washing-machine-sprite.svg" />
+    <link rel="preload" as="image" href="images/mop-sprite.svg" />
+    <link rel="preload" as="image" href="images/fan-sprite.svg" />
+    <link rel="preload" as="image" href="images/box-sprite.svg" />
     <link rel="stylesheet" href="stylesheets/style.css" />
   </head>
   <body>
@@ -13,6 +47,13 @@
 
       <!-- Первый экран -->
       <section class="hero" id="hero">
+        <div class="machine machine_ice" aria-hidden="true"></div>
+        <div class="machine machine_thermometer" aria-hidden="true"></div>
+        <div class="machine machine_pump" aria-hidden="true"></div>
+        <div class="machine machine_valve" aria-hidden="true"></div>
+        <div class="machine machine_counter" aria-hidden="true"></div>
+        <div class="machine machine_switch" aria-hidden="true"></div>
+
         <h1 class="hero_title">ХМУРЫМ<br />ТОЖЕ<br />РАДЫ</h1>
 
         <div
@@ -32,6 +73,13 @@
 
       <!-- Конвейеры -->
       <section class="pipe_transition" aria-label="Транспортировка облака">
+        <div class="machine machine_gears" aria-hidden="true"></div>
+        <div class="machine machine_speed" aria-hidden="true"></div>
+        <div class="machine machine_oil" aria-hidden="true"></div>
+        <div class="machine machine_slider" aria-hidden="true"></div>
+        <div class="machine machine_pulse" aria-hidden="true"></div>
+        <div class="machine machine_lever" aria-hidden="true"></div>
+
         <div class="progress progress_one" aria-label="Этап 1 из 5">
           <span></span><span></span><span></span><span></span><span></span>
         </div>
@@ -59,13 +107,19 @@
 
       <!-- Стирка -->
       <section class="foam">
+        <div class="machine machine_tanks" aria-hidden="true"></div>
+        <div class="machine machine_hot" aria-hidden="true"></div>
+        <div class="machine machine_impeller" aria-hidden="true"></div>
+        <div class="machine machine_mixer" aria-hidden="true"></div>
+        <div class="machine machine_pedal" aria-hidden="true"></div>
+
         <div class="progress progress_two" aria-label="Этап 2 из 5">
           <span></span><span></span><span></span><span></span><span></span>
         </div>
 
         <h2 class="section_title foam_title">
           ДАЛЬШЕ<span class="wide_break"><br /></span
-          ><span class="mobile_space"> </span>БУДЕТ<br />ПЕНЕЕ
+          ><span class="mobile_space"> </span>БУДЕТ<br />ПЕННЕЕ
         </h2>
 
         <p class="section_text foam_text">
@@ -89,6 +143,13 @@
 
       <!-- Удаление пятен -->
       <section class="stain">
+        <div class="machine machine_drip" aria-hidden="true"></div>
+        <div class="machine machine_dose" aria-hidden="true"></div>
+        <div class="machine machine_wave" aria-hidden="true"></div>
+        <div class="machine machine_handle" aria-hidden="true"></div>
+        <div class="machine machine_timer" aria-hidden="true"></div>
+        <div class="machine machine_flush" aria-hidden="true"></div>
+
         <div class="progress progress_three" aria-label="Этап 3 из 5">
           <span></span><span></span><span></span><span></span><span></span>
         </div>
@@ -120,6 +181,11 @@
 
       <!-- Сушка -->
       <section class="fluff">
+        <div class="machine machine_steam" aria-hidden="true"></div>
+        <div class="machine machine_heat" aria-hidden="true"></div>
+        <div class="machine machine_shutter" aria-hidden="true"></div>
+        <div class="machine machine_turbine" aria-hidden="true"></div>
+
         <div class="progress progress_four" aria-label="Этап 4 из 5">
           <span></span><span></span><span></span><span></span><span></span>
         </div>
@@ -145,6 +211,13 @@
 
       <!-- Упаковка -->
       <section class="cloud">
+        <div class="machine machine_pressure" aria-hidden="true"></div>
+        <div class="machine machine_seal" aria-hidden="true"></div>
+        <div class="machine machine_cooler" aria-hidden="true"></div>
+        <div class="machine machine_lights" aria-hidden="true"></div>
+        <div class="machine machine_rollers" aria-hidden="true"></div>
+        <div class="machine machine_release" aria-hidden="true"></div>
+
         <div class="progress progress_five" aria-label="Этап 5 из 5">
           <span></span><span></span><span></span><span></span><span></span>
         </div>
@@ -168,14 +241,6 @@
           alt=""
         />
         <img class="final_belt" src="images/conveyor.svg" alt="" />
-
-        <div
-          class="sprite stamp_sprite"
-          role="img"
-          aria-label="Штамп OBION на чеке"
-        ></div>
-
-        <img class="static_art stamp" src="images/stamp.svg" alt="" />
         <img
           class="quality_check"
           src="images/quality-check.svg"

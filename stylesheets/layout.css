@@ -13,8 +13,8 @@ html {
 body {
   width: 100%;
   overflow-x: hidden;
-  background: #000;
-  color: #fd4e03;
+  background: #26364a;
+  color: #fff;
   font-family: Inter, Arial, sans-serif;
   font-weight: 800;
 }
@@ -70,6 +70,7 @@ section > p,
 /* Общие настройки спрайтов */
 
 .sprite {
+  display: block;
   aspect-ratio: 4 / 5;
   background-repeat: no-repeat;
   background-size: 400% 300%;
@@ -97,11 +98,6 @@ section > p,
 
 .box_sprite {
   clip-path: inset(0 0 11% 0);
-}
-
-.stamp_sprite {
-  clip-path: inset(0 23% 0 23%);
-  z-index: 2;
 }
 
 .mobile_space,
@@ -322,6 +318,7 @@ section > p,
 }
 
 .mop_sprite {
+  z-index: 5;
   left: 6.25vw;
   top: 9.114583vw;
   width: 72.916667vw;
@@ -418,18 +415,6 @@ section > p,
   width: 84.895833vw;
 }
 
-.stamp {
-  left: 4.166667vw;
-  top: 32.291667vw;
-  width: 16.145833vw;
-}
-
-.stamp_sprite {
-  left: -2.8125vw;
-  top: 28.125vw;
-  width: 30.208333vw;
-}
-
 .quality_check {
   left: 74.479167vw;
   top: 46.875vw;
@@ -488,4 +473,393 @@ section > p,
 
 .progress_one {
   top: 6.40625vw;
+}
+
+/* Оборудование на заднем плане */
+
+section,
+.footer {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.hero_title {
+  color: #fd4e03;
+}
+
+.section_title,
+.footer_text {
+  color: #fb4800;
+}
+
+.hero_title,
+.section_title,
+.section_text {
+  letter-spacing: 0;
+}
+
+.footer {
+  border-color: #0154fd;
+}
+
+.machine {
+  position: absolute;
+  background-size: 400% 300%;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+}
+
+.sprite,
+section > img,
+section > h1,
+section > h2,
+section > p {
+  pointer-events: none;
+}
+
+/* В финальном макете эти элементы отсутствуют */
+
+section .progress,
+section .diagnostics,
+section .cloud_speed,
+section .bubbles,
+section .particles,
+section .air_left,
+section .air_right,
+section .quality_check {
+  display: none;
+}
+
+.hero {
+  background-image: url("../images/hero-desktop.svg");
+}
+
+.machine_ice {
+  left: 10.585284vw;
+  top: 38.085269vw;
+  width: 8.8296vw;
+  height: 22.619533vw;
+  background-image: url("../images/ice.svg");
+}
+
+.machine_thermometer {
+  left: 27.386575vw;
+  top: 38.886373vw;
+  width: 5.227129vw;
+  height: 10.227238vw;
+  background-image: url("../images/thermometer.svg");
+}
+
+.machine_pump {
+  left: 8.166453vw;
+  top: 64.966529vw;
+  width: 15.667291vw;
+  height: 12.787115vw;
+  background-image: url("../images/pump.svg");
+}
+
+.machine_valve {
+  left: 27.430284vw;
+  top: 58.172169vw;
+  width: 9.139276vw;
+  height: 9.555728vw;
+  background-image: url("../images/valve.svg");
+}
+
+.machine_counter {
+  left: 80.104186vw;
+  top: 67.704118vw;
+  width: 9.791957vw;
+  height: 6.591958vw;
+  background-image: url("../images/counter.svg");
+}
+
+.machine_switch {
+  left: 46.9274vw;
+  top: 72.387479vw;
+  width: 7.145147vw;
+  height: 8.22527vw;
+  background-image: url("../images/switch.svg");
+}
+
+.pipe_transition {
+  background-image: url("../images/pipe_transition-desktop.svg");
+}
+
+.machine_gears {
+  left: 5.255383vw;
+  top: 13.975494vw;
+  width: 11.48923vw;
+  height: 10.049192vw;
+  background-image: url("../images/gears.svg");
+}
+
+.machine_speed {
+  left: 88.083401vw;
+  top: 14.883255vw;
+  width: 7.833596vw;
+  height: 6.233599vw;
+  background-image: url("../images/speed.svg");
+}
+
+.machine_oil {
+  left: 76.304764vw;
+  top: 38.584731vw;
+  width: 9.390665vw;
+  height: 21.15077vw;
+  background-image: url("../images/oil.svg");
+}
+
+.machine_slider {
+  left: 88.083401vw;
+  top: 43.723327vw;
+  width: 7.833596vw;
+  height: 6.553512vw;
+  background-image: url("../images/slider.svg");
+}
+
+.machine_pulse {
+  left: 73.995335vw;
+  top: 58.99478vw;
+  width: 10.009521vw;
+  height: 6.00981vw;
+  background-image: url("../images/pulse.svg");
+}
+
+.machine_lever {
+  left: 40.344425vw;
+  top: 34.225757vw;
+  width: 7.311422vw;
+  height: 9.228599vw;
+  background-image: url("../images/lever.svg");
+}
+
+.foam {
+  background-image: url("../images/foam-desktop.svg");
+}
+
+.machine_tanks {
+  left: 18.918385vw;
+  top: 46.475061vw;
+  width: 15.163182vw;
+  height: 20.562782vw;
+  background-image: url("../images/tanks.svg");
+}
+
+.machine_hot {
+  left: 6.630284vw;
+  top: 45.711458vw;
+  width: 8.73924vw;
+  height: 9.140073vw;
+  background-image: url("../images/hot.svg");
+}
+
+.machine_impeller {
+  left: 19.472413vw;
+  top: 72.667924vw;
+  width: 16.015263vw;
+  height: 15.226414vw;
+  background-image: url("../images/impeller.svg");
+}
+
+.machine_mixer {
+  left: 4.824573vw;
+  top: 64.986673vw;
+  width: 12.350880vw;
+  height: 11.690748vw;
+  background-image: url("../images/mixer.svg");
+}
+
+.machine_pedal {
+  left: 7.778878vw;
+  top: 84.590774vw;
+  width: 7.441958vw;
+  height: 6.091514vw;
+  background-image: url("../images/pedal.svg");
+}
+
+.stain {
+  background-image: url("../images/stain-desktop.svg");
+}
+
+.machine_drip {
+  left: 11.522767vw;
+  top: 10.882986vw;
+  width: 6.954258vw;
+  height: 26.634655vw;
+  background-image: url("../images/drip.svg");
+}
+
+.machine_dose {
+  left: 25.212795vw;
+  top: 12.613265vw;
+  width: 9.574398vw;
+  height: 8.774386vw;
+  background-image: url("../images/dose.svg");
+}
+
+.machine_wave {
+  left: 8.197601vw;
+  top: 45.61829vw;
+  width: 18.604784vw;
+  height: 11.764867vw;
+  background-image: url("../images/wave.svg");
+}
+
+.machine_handle {
+  left: 31.777559vw;
+  top: 40.257557vw;
+  width: 10.444799vw;
+  height: 9.485778vw;
+  background-image: url("../images/handle.svg");
+}
+
+.machine_timer {
+  left: 48.516617vw;
+  top: 44.516397vw;
+  width: 10.96718vw;
+  height: 10.96775vw;
+  background-image: url("../images/timer.svg");
+}
+
+.machine_flush {
+  left: 26.21276vw;
+  top: 63.813832vw;
+  width: 9.574398vw;
+  height: 6.373958vw;
+  background-image: url("../images/flush.svg");
+}
+
+.fluff {
+  background-image: url("../images/fluff-desktop.svg");
+}
+
+.machine_steam {
+  left: 61.426342vw;
+  top: 21.976617vw;
+  width: 15.147512vw;
+  height: 33.088036vw;
+  background-image: url("../images/steam.svg");
+}
+
+.machine_heat {
+  left: 82.104116vw;
+  top: 29.804128vw;
+  width: 9.791957vw;
+  height: 6.391554vw;
+  background-image: url("../images/heat.svg");
+}
+
+.machine_shutter {
+  left: 63.114393vw;
+  top: 53.044069vw;
+  width: 10.771296vw;
+  height: 9.572754vw;
+  background-image: url("../images/shutter.svg");
+}
+
+.machine_turbine {
+  left: 80.145749vw;
+  top: 47.146167vw;
+  width: 13.708832vw;
+  height: 13.708559vw;
+  background-image: url("../images/turbine.svg");
+}
+
+.cloud {
+  background-image: url("../images/cloud-desktop.svg");
+}
+
+.machine_pressure {
+  left: 21.344399vw;
+  top: 33.745272vw;
+  width: 7.311266vw;
+  height: 6.510673vw;
+  background-image: url("../images/pressure.svg");
+}
+
+.machine_seal {
+  left: 20.059653vw;
+  top: 52.257301vw;
+  width: 9.880905vw;
+  height: 7.08619vw;
+  background-image: url("../images/seal.svg");
+}
+
+.machine_cooler {
+  left: 73.961011vw;
+  top: 31.361404vw;
+  width: 14.498344vw;
+  height: 18.278571vw;
+  background-image: url("../images/cooler.svg");
+}
+
+.machine_lights {
+  left: 90.443327vw;
+  top: 30.083691vw;
+  width: 5.113675vw;
+  height: 7.833443vw;
+  background-image: url("../images/lights.svg");
+}
+
+.machine_rollers {
+  left: 75.155956vw;
+  top: 55.406795vw;
+  width: 14.688017vw;
+  height: 10.187812vw;
+  background-image: url("../images/rollers.svg");
+}
+
+.machine_release {
+  left: 6.083331vw;
+  top: 54.883847vw;
+  width: 7.833596vw;
+  height: 6.233158vw;
+  background-image: url("../images/release.svg");
+}
+
+.footer {
+  background-image: url("../images/footer-desktop.svg");
+}
+
+.foam_title {
+  left: 4.166667vw;
+  top: 6.25vw;
+  width: 44.270833vw;
+  font-size: 6.770833vw;
+}
+
+.foam_text {
+  left: 4.166667vw;
+  top: 31.25vw;
+  width: 35.9375vw;
+  font-size: 3.125vw;
+}
+
+.stain_title {
+  left: 37.5vw;
+  top: 6.25vw;
+  width: 51.5625vw;
+  font-size: 7.8125vw;
+}
+
+.fluff_title {
+  left: 4.166667vw;
+  top: 6.25vw;
+  width: 84.895833vw;
+  font-size: 7.8125vw;
+}
+
+.cloud_title {
+  left: 4.166667vw;
+  top: 6.25vw;
+  width: 84.895833vw;
+  font-size: 7.8125vw;
+}
+
+.cloud_text {
+  left: 4.166667vw;
+  top: 23.958333vw;
+  width: 84.895833vw;
+  font-size: 3.125vw;
 }
