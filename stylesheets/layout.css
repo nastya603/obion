@@ -665,7 +665,7 @@ section .quality_check {
 .machine_mixer {
   left: 4.824573vw;
   top: 64.986673vw;
-  width: 12.350880vw;
+  width: 12.35088vw;
   height: 11.690748vw;
   background-image: url("../images/mixer.svg");
 }
@@ -862,4 +862,32 @@ section .quality_check {
   top: 23.958333vw;
   width: 84.895833vw;
   font-size: 3.125vw;
+}
+/* Информация о проекте */
+
+.project_credits {
+  display: grid;
+  grid-template-columns: 1.4fr 1.2fr 1.2fr auto;
+  gap: 3vw;
+  padding: 4vw 4.166667vw;
+  background: #172536;
+  color: #fb4800;
+  font-family: Inter, Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.6vw;
+  line-height: 1.35;
+}
+
+.project_credits img {
+  display: block;
+  width: 23vw;
+  height: auto;
+  object-fit: contain;
+}
+
+.project_credits p {
+  margin-bottom: 0.6em;
+  color: #ffffff;
+  font-size: 0.8em;
+  text-transform: uppercase;
 }

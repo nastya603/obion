@@ -652,7 +652,7 @@
     left: 40.343988vw;
     top: 36.282853vw;
     width: 7.311512vw;
-    height: 9.228490vw;
+    height: 9.22849vw;
   }
 
   .foam {
@@ -683,7 +683,7 @@
   .machine_mixer {
     left: 4.148794vw;
     top: 56.946061vw;
-    width: 10.621850vw;
+    width: 10.62185vw;
     height: 10.053779vw;
   }
 
@@ -746,7 +746,7 @@
 
   .machine_steam {
     left: 61.426149vw;
-    top: 28.719370vw;
+    top: 28.71937vw;
     width: 15.147668vw;
     height: 33.090778vw;
   }
@@ -1040,9 +1040,9 @@
 
   .machine_steam {
     left: 60.553274vw;
-    top: 32.553920vw;
+    top: 32.55392vw;
     width: 14.616276vw;
-    height: 31.930610vw;
+    height: 31.93061vw;
   }
 
   .machine_heat {
@@ -1150,5 +1150,29 @@
     top: 28.205128vw;
     width: 89.74359vw;
     font-size: 4.615385vw;
+  }
+}
+/* Информация о проекте на планшете */
+
+@media (max-width: 1023px) {
+  .project_credits {
+    grid-template-columns: 1fr 1fr auto;
+    gap: 24px;
+    padding-block: 32px;
+    font-size: 16px;
+  }
+
+  .project_credits img {
+    grid-column: 1 / -1;
+    width: 240px;
+  }
+}
+
+/* Информация о проекте на телефоне */
+
+@media (max-width: 599px) {
+  .project_credits {
+    grid-template-columns: 1fr;
+    padding: 28px 5.128205vw;
   }
 }
