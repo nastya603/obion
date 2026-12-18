@@ -53,6 +53,7 @@
 }
 
 /* Размер выходящего облака совпадает с облаком на ленте */
+
 @media (min-width: 600px) and (max-width: 1023px) {
   .pipe_sprite {
     background-image: url("../images/pipe-tablet-sprite.svg");
@@ -540,6 +541,7 @@
   }
 
   /* Нижняя лента использует тот же мобильный спрайт */
+
   .pipe_transition .conveyor_sprite::after {
     content: "";
     position: absolute;
@@ -575,6 +577,7 @@
   }
 
   /* Оставляем видимым первый кадр каждого механизма. */
+
   .route {
     background: #ffffff;
   }
@@ -674,5 +677,29 @@
   .machine_turbine:hover,
   .machine_gears:hover {
     animation-duration: 1s;
+  }
+}
+
+/* Остановка при наведении только на оранжево-синюю полосу */
+
+@media (hover: hover) and (pointer: fine) {
+  .footer .footer_image {
+    display: block;
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 5.65vw;
+    margin: 0;
+    transform: none;
+    visibility: visible;
+    opacity: 0;
+    pointer-events: auto;
+    z-index: 10;
+  }
+
+  .footer:has(.footer_image:hover)::after {
+    animation-play-state: paused;
   }
 }
