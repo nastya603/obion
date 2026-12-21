@@ -1,0 +1,9 @@
+<svg viewBox="0 0 1920 1600" fill="none" xmlns="http://www.w3.org/2000/svg"><g>
+<path d="M1768.16 1390H1005.92C972.64 1390 956 1406.64 956 1439.92V1443" stroke-width="62.976" stroke-linecap="round" stroke-linejoin="round" stroke="#172739"/>
+<path d="M1768.16 1390H1005.92C972.64 1390 956 1406.64 956 1439.92V1443" stroke-width="42.24" stroke-linecap="round" stroke-linejoin="round" stroke="#4C687F"/>
+<path d="M1768.16 1390H1005.92C972.64 1390 956 1406.64 956 1439.92V1443" stroke="white" opacity=".36" stroke-dasharray="32 66" stroke-width="9" stroke-linecap="round" class="flow"/></g>
+<g>
+<path d="M1670 1408.56V1279.92C1670 1246.64 1686.64 1230 1719.92 1230H1790.96" stroke-width="62.9762" stroke-linecap="round" stroke-linejoin="round" stroke="#172739"/>
+<path d="M1670 1408.56V1279.92C1670 1246.64 1686.64 1230 1719.92 1230H1790.96" stroke-width="42.24" stroke-linecap="round" stroke-linejoin="round" stroke="#365F90"/>
+<path d="M1670 1408.56V1279.92C1670 1246.64 1686.64 1230 1719.92 1230H1790.96" stroke="white" opacity=".36" stroke-dasharray="32 66" stroke-width="9" stroke-linecap="round" class="flow"/></g>
+<style>.flow{animation:move 1.15s linear infinite}@keyframes move{to{stroke-dashoffset:-98}}</style></svg>

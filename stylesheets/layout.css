@@ -1,870 +1,436 @@
-/* Общие настройки */
-
+@font-face {
+  font-family: Inter;
+  src: url("../fonts/inter.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+:root {
+  --ink: #080e17;
+  --orange: #fd4e03;
+  --blue: #0154fd;
+  --line: max(1.6px, 0.54vw);
+  --edge: 4.8vw;
+  --gap: 2.4vw;
+}
 * {
   box-sizing: border-box;
 }
-
 html {
-  width: 100%;
-  overflow-x: hidden;
   scroll-behavior: smooth;
 }
-
 body {
-  width: 100%;
-  overflow-x: hidden;
-  background: #26364a;
-  color: #fff;
-  font-family: Inter, Arial, sans-serif;
-  font-weight: 800;
-}
-
-main {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  isolation: isolate;
-}
-
-section,
-.footer {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-}
-
-img {
-  display: block;
-  height: auto;
-}
-
-section > img,
-section > .sprite,
-section > h1,
-section > h2,
-section > p,
-.progress,
-.footer > * {
-  position: absolute;
-}
-
-/* Типографика */
-
-.hero_title,
-.section_title,
-.section_text {
-  z-index: 4;
-  line-height: 1.0123;
-  text-align: left;
-}
-
-.hero_title,
-.section_title {
-  letter-spacing: -0.035em;
-}
-
-.section_text {
-  letter-spacing: -0.025em;
-}
-
-/* Общие настройки спрайтов */
-
-.sprite {
-  display: block;
-  aspect-ratio: 4 / 5;
-  background-repeat: no-repeat;
-  background-size: 400% 300%;
+  font:
+    800 16px/1 Inter,
+    Arial,
+    sans-serif;
+  color: white;
+  /* Единый фон от первого экрана до блока HSE. */
+  background-color: #25344a;
+  background-image:
+    linear-gradient(
+      90deg,
+      #17273966 0 0.28vw,
+      #58728c44 0.28vw 0.52vw,
+      transparent 0.52vw
+    ),
+    linear-gradient(
+      #17273966 0 0.28vw,
+      #58728c44 0.28vw 0.52vw,
+      transparent 0.52vw
+    );
+  background-size: 31.25vw 57vw;
   background-position: 0 0;
-  z-index: 1;
 }
-
-.static_art {
-  display: none;
+section {
+  position: relative;
 }
-
+main {
+  overflow: hidden;
+}
+h1,
+h2,
+.footer_text {
+  color: var(--orange);
+}
+h1,
+h2,
+.section_text {
+  position: absolute;
+  z-index: 3;
+  left: var(--edge);
+  top: 5.42vw;
+  pointer-events: none;
+}
+h1 {
+  font-size: 10.35vw;
+  top: 3.1vw;
+}
+h2 {
+  font-size: 7.6vw;
+}
+.foam_title {
+  font-size: 6.75vw;
+}
+.stain_title {
+  left: 37.5vw;
+}
+.section_text {
+  font-size: 3.125vw;
+  line-height: 1.1;
+}
+.foam_text {
+  top: calc(25.67vw + var(--gap));
+}
+.cloud_text {
+  top: calc(20.62vw + var(--gap));
+}
+.mobile_space,
+.mobile_break,
+.static_art,
+.progress,
+.final_belt,
 .diagnostics,
 .cloud_speed,
 .bubbles,
-.particles,
 .air_left,
 .air_right,
-.quality_check {
-  z-index: 2;
-}
-
-.final_belt {
-  z-index: 0;
-}
-
-.box_sprite {
-  clip-path: inset(0 0 11% 0);
-}
-
-.mobile_space,
-.mobile_break {
+.footer_image {
   display: none;
 }
-
-/* Индикаторы этапов очистки */
-
-.progress {
-  display: flex;
-  gap: 3%;
-  z-index: 4;
-}
-
-.progress span {
-  flex: 1;
-  background: #0154fd;
-  border-radius: 100px;
-}
-
-.progress_one span:nth-child(-n + 1),
-.progress_two span:nth-child(-n + 2),
-.progress_three span:nth-child(-n + 3),
-.progress_four span:nth-child(-n + 4),
-.progress_five span {
-  background: #fd4e03;
-}
-
-/* Длинная стрелка с цветовым импульсом */
-
-.route {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  pointer-events: none;
-
-  background: linear-gradient(
-    to bottom,
-    #ffffff 0%,
-    #ffffff 39%,
-    #fd4e03 45%,
-    #0154fd 50%,
-    #fd4e03 55%,
-    #ffffff 61%,
-    #ffffff 100%
-  );
-
-  background-size: 100% 200%;
-  background-position: 0 100%;
-
-  -webkit-mask: url("../images/route-desktop.svg") center top / 100% 100%
-    no-repeat;
-  mask: url("../images/route-desktop.svg") center top / 100% 100% no-repeat;
-  mask-mode: luminance;
-}
-
-/* Высота экранов — компьютер 1920 */
-
 .hero {
-  height: 87.34375vw;
+  height: 83.333333vw;
 }
-
 .pipe_transition {
-  height: 70.3125vw;
+  height: 74.6875vw;
 }
-
 .foam {
-  height: 95.3125vw;
+  height: 92.03125vw;
 }
-
 .stain {
-  height: 108.541667vw;
+  height: 103.020833vw;
 }
-
 .fluff {
-  height: 113.229167vw;
+  height: 105vw;
 }
-
 .cloud {
-  height: 102.8125vw;
+  height: 100vw;
 }
-
-.footer {
-  height: 15.104167vw;
-}
-
-/* Первый экран */
-
-.hero_title {
-  left: 4.166667vw;
-  top: 4.010417vw;
-  width: 60.572917vw;
-  font-size: 10.416667vw;
-}
-
-.pipe {
-  left: 36.875vw;
-  top: 11.979167vw;
-  width: 70.833333vw;
-}
-
-.hero_cloud {
-  left: 58.958333vw;
-  top: 8.802083vw;
-  width: 26.666667vw;
-}
-
-.diagnostics {
-  left: 5.729167vw;
-  top: 51.041667vw;
-  width: 20.3125vw;
-}
-
-.pipe_sprite {
-  left: 31.25vw;
-  top: 3.385417vw;
-  width: 70.833333vw;
-}
-
-/* Конвейеры */
-
-.belt_upper {
-  left: 19.791667vw;
-  top: 13.020833vw;
-  width: 66.666667vw;
-}
-
-.belt_lower {
-  left: 4.166667vw;
-  top: 42.708333vw;
-  width: 66.666667vw;
-}
-
-.travel_upper {
-  left: 49.479167vw;
-  top: 8.854167vw;
-  width: 14.583333vw;
-}
-
-.travel_lower {
-  left: 17.1875vw;
-  top: 38.541667vw;
-  width: 14.583333vw;
-}
-
-.cloud_speed {
-  left: 74.479167vw;
-  top: 40.625vw;
-  width: 13.541667vw;
-}
-
-.conveyor_sprite {
-  left: 3.125vw;
-  top: -7.552083vw;
-  width: 66.666667vw;
-}
-
-/* Стирка */
-
-.foam_title {
-  left: 51.5625vw;
-  top: 6.25vw;
-  width: 44.270833vw;
-  font-size: 6.770833vw;
-}
-
-.foam_text {
-  left: 53.125vw;
-  top: 31.25vw;
-  width: 35.9375vw;
-  font-size: 3.125vw;
-}
-
-.washing_machine {
-  left: 4.166667vw;
-  top: 7.8125vw;
-  width: 58.333333vw;
-}
-
-.washer_sprite {
-  left: -7.1875vw;
-  top: -5.208333vw;
-  width: 74.791667vw;
-}
-
-.bubbles {
-  left: 68.75vw;
-  top: 49.479167vw;
-  width: 17.1875vw;
-}
-
-/* Удаление пятен */
-
-.stain_title {
-  left: 37.5vw;
-  top: 6.25vw;
-  width: 51.5625vw;
-  font-size: 7.8125vw;
-}
-
-.stain_belt {
-  left: 4.166667vw;
-  top: 75.520833vw;
-  width: 83.333333vw;
-}
-
-.mop {
-  left: 81.791667vw;
-  top: 6.822917vw;
-  width: 32.291667vw;
-}
-
-.stain_cloud {
-  left: 44.270833vw;
-  top: 67.708333vw;
-  width: 18.229167vw;
-}
-
-.mop_sprite {
-  z-index: 5;
-  left: 6.25vw;
-  top: 9.114583vw;
-  width: 72.916667vw;
-}
-
-.particles {
-  left: 5.208333vw;
-  top: 37.5vw;
-  width: 20.3125vw;
-}
-
-/* Сушка */
-
-.fluff_title {
-  left: 4.166667vw;
-  top: 6.25vw;
-  width: 84.895833vw;
-  font-size: 7.8125vw;
-}
-
-.fluff_belt {
-  left: 4.166667vw;
-  top: 72.395833vw;
-  width: 84.895833vw;
-}
-
-.fan {
-  left: 8.229167vw;
-  top: 35.104167vw;
-  width: 49.479167vw;
-}
-
-.fluff_cloud {
-  left: 62.5vw;
-  top: 64.583333vw;
-  width: 18.229167vw;
-}
-
-.fan_sprite {
-  left: 1.354167vw;
-  top: 3.645833vw;
-  width: 73.958333vw;
-}
-
-.air_left {
-  left: 58.333333vw;
-  top: 33.854167vw;
-  width: 17.708333vw;
-}
-
-.air_right {
-  left: 78.125vw;
-  top: 33.854167vw;
-  width: 12.5vw;
-}
-
-/* Упаковка */
-
-.cloud_title {
-  left: 4.166667vw;
-  top: 6.25vw;
-  width: 91.666667vw;
-  font-size: 7.8125vw;
-}
-
-.cloud_text {
-  left: 4.166667vw;
-  top: 23.958333vw;
-  width: 84.895833vw;
-  font-size: 3.125vw;
-}
-
-.cloud_box {
-  left: 29.166667vw;
-  top: 39.583333vw;
-  width: 40.625vw;
-}
-
-.final_cloud {
-  left: 39.583333vw;
-  top: 33.854167vw;
-  width: 20.3125vw;
-}
-
-.box_sprite {
-  left: 23.125vw;
-  top: 15.104167vw;
-  width: 50.520833vw;
-}
-
-.final_belt {
-  left: 4.166667vw;
-  top: 69.270833vw;
-  width: 84.895833vw;
-}
-
-.quality_check {
-  left: 74.479167vw;
-  top: 46.875vw;
-  width: 13.020833vw;
-}
-
-/* Футер */
-
-.footer {
-  border-top: 1px solid #fd4e03;
-}
-
-.footer_logo {
-  left: 4.166667vw;
-  top: 1.5625vw;
-  width: 20vw;
-  font-size: 2.5vw;
-}
-
-.footer_text {
-  left: 22vw;
-  top: 1.5625vw;
-  width: 55vw;
-  font-size: 2.5vw;
-  text-align: center;
-}
-
-.footer_link {
-  left: 72.833333vw;
-  top: 1.5625vw;
-  width: 23vw;
-  font-size: 2.5vw;
-  color: inherit;
-  text-decoration: none;
-  text-align: right;
-}
-
-.footer_link:hover {
-  color: #0154fd;
-}
-
-.footer_image {
-  left: 0;
+.sprite,
+.machine {
+  position: absolute;
   bottom: 0;
-  width: 100%;
-}
-
-/* Расположение индикаторов */
-
-.progress {
-  left: 4.166667vw;
-  top: 1.197917vw;
-  width: 16.041667vw;
-  height: 1.875vw;
-}
-
-.progress_one {
-  top: 6.40625vw;
-}
-
-/* Оборудование на заднем плане */
-
-section,
-.footer {
   background-size: 100% 100%;
   background-repeat: no-repeat;
 }
-
-.hero_title {
-  color: #fd4e03;
-}
-
-.section_title,
-.footer_text {
-  color: #fb4800;
-}
-
-.hero_title,
-.section_title,
-.section_text {
-  letter-spacing: 0;
-}
-
-.footer {
-  border-color: #0154fd;
-}
-
-.machine {
-  position: absolute;
-  background-size: 400% 300%;
-  background-position: 0 0;
-  background-repeat: no-repeat;
-}
-
-.sprite,
-section > img,
-section > h1,
-section > h2,
-section > p {
+.sprite {
+  width: 100%;
   pointer-events: none;
 }
-
-/* В финальном макете эти элементы отсутствуют */
-
-section .progress,
-section .diagnostics,
-section .cloud_speed,
-section .bubbles,
-section .particles,
-section .air_left,
-section .air_right,
-section .quality_check {
-  display: none;
+.pipe_sprite {
+  aspect-ratio: 1920/1600;
+  --scene: url("../images/pipe-sprite.svg");
 }
-
-.hero {
-  background-image: url("../images/hero-desktop.svg");
+.conveyor_sprite {
+  aspect-ratio: 1920/1434;
+  --scene: url("../images/conveyor-sprite.svg");
 }
-
+.washer_sprite {
+  aspect-ratio: 1920/1767;
+  --scene: url("../images/washing-machine-sprite.svg");
+}
+.mop_sprite {
+  aspect-ratio: 1920/1978;
+  --scene: url("../images/mop-sprite.svg");
+}
+.fan_sprite {
+  aspect-ratio: 1920/2016;
+  --scene: url("../images/fan-sprite.svg");
+}
+.box_sprite {
+  aspect-ratio: 1;
+  --scene: url("../images/box-sprite.svg");
+}
+.machine {
+  z-index: 1;
+  background-size: 400% 300%;
+  background-position: 0 0;
+}
+/* Единый маршрут вдоль границ секций */
+main {
+  position: relative;
+  padding-bottom: 2.604167vw;
+}
+.route {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background: url("../images/route.svg") center/100% 100% no-repeat;
+}
+/* Приборы на трубах */
 .machine_ice {
-  left: 10.585284vw;
-  top: 38.085269vw;
-  width: 8.8296vw;
-  height: 22.619533vw;
+  left: 10.3125vw;
+  bottom: 27.08333vw;
+  width: 8.54167vw;
+  height: 17.96875vw;
   background-image: url("../images/ice.svg");
 }
-
 .machine_thermometer {
-  left: 27.386575vw;
-  top: 38.886373vw;
-  width: 5.227129vw;
-  height: 10.227238vw;
+  left: 26.04167vw;
+  bottom: 30.72917vw;
+  width: 11.97917vw;
+  height: 11.97917vw;
   background-image: url("../images/thermometer.svg");
 }
-
 .machine_pump {
-  left: 8.166453vw;
-  top: 64.966529vw;
-  width: 15.667291vw;
-  height: 12.787115vw;
+  left: 13.54167vw;
+  bottom: 5.20833vw;
+  width: 11.97917vw;
+  height: 11.97917vw;
   background-image: url("../images/pump.svg");
 }
-
 .machine_valve {
-  left: 27.430284vw;
-  top: 58.172169vw;
-  width: 9.139276vw;
-  height: 9.555728vw;
+  left: 28.125vw;
+  bottom: 16.45833vw;
+  width: 7.76042vw;
+  height: 7.76042vw;
   background-image: url("../images/valve.svg");
 }
-
 .machine_counter {
-  left: 80.104186vw;
-  top: 67.704118vw;
-  width: 9.791957vw;
-  height: 6.591958vw;
+  left: 80.98958vw;
+  bottom: 4.94792vw;
+  width: 11.97917vw;
+  height: 11.97917vw;
   background-image: url("../images/counter.svg");
 }
-
 .machine_switch {
-  left: 46.9274vw;
-  top: 72.387479vw;
-  width: 7.145147vw;
-  height: 8.22527vw;
+  left: 46.61458vw;
+  bottom: 4.53125vw;
+  width: 6.35417vw;
+  height: 12.76042vw;
   background-image: url("../images/switch.svg");
 }
-
-.pipe_transition {
-  background-image: url("../images/pipe_transition-desktop.svg");
-}
-
 .machine_gears {
-  left: 5.255383vw;
-  top: 13.975494vw;
-  width: 11.48923vw;
-  height: 10.049192vw;
+  left: 4.01042vw;
+  bottom: 62.03125vw;
+  width: 11.97917vw;
+  height: 11.97917vw;
   background-image: url("../images/gears.svg");
 }
-
 .machine_speed {
-  left: 88.083401vw;
-  top: 14.883255vw;
-  width: 7.833596vw;
-  height: 6.233599vw;
+  left: 86.09375vw;
+  bottom: 46.45833vw;
+  width: 14.63542vw;
+  height: 12.76042vw;
   background-image: url("../images/speed.svg");
 }
-
 .machine_oil {
-  left: 76.304764vw;
-  top: 38.584731vw;
-  width: 9.390665vw;
-  height: 21.15077vw;
+  left: 80.20833vw;
+  bottom: 20.72917vw;
+  width: 8.54167vw;
+  height: 12.55208vw;
   background-image: url("../images/oil.svg");
 }
-
 .machine_slider {
-  left: 88.083401vw;
-  top: 43.723327vw;
-  width: 7.833596vw;
-  height: 6.553512vw;
+  left: 37.91667vw;
+  bottom: 29.895833vw;
+  width: 8.38542vw;
+  height: 10.416663vw;
   background-image: url("../images/slider.svg");
 }
-
 .machine_pulse {
-  left: 73.995335vw;
-  top: 58.99478vw;
-  width: 10.009521vw;
-  height: 6.00981vw;
+  left: 63.33333vw;
+  bottom: 1.45833vw;
+  width: 14.58333vw;
+  height: 8.95833vw;
   background-image: url("../images/pulse.svg");
 }
-
 .machine_lever {
-  left: 40.344425vw;
-  top: 34.225757vw;
-  width: 7.311422vw;
-  height: 9.228599vw;
+  left: 77.8125vw;
+  bottom: 6.66667vw;
+  width: 13.38542vw;
+  height: 8.75vw;
   background-image: url("../images/lever.svg");
 }
-
-.foam {
-  background-image: url("../images/foam-desktop.svg");
-}
-
 .machine_tanks {
-  left: 18.918385vw;
-  top: 46.475061vw;
-  width: 15.163182vw;
-  height: 20.562782vw;
+  left: 17.23958vw;
+  bottom: 27.65625vw;
+  width: 8.54167vw;
+  height: 17.96875vw;
   background-image: url("../images/tanks.svg");
 }
-
 .machine_hot {
-  left: 6.630284vw;
-  top: 45.711458vw;
-  width: 8.73924vw;
-  height: 9.140073vw;
+  left: 27.13542vw;
+  bottom: 27.65625vw;
+  width: 8.54167vw;
+  height: 17.96875vw;
   background-image: url("../images/hot.svg");
 }
-
 .machine_impeller {
-  left: 19.472413vw;
-  top: 72.667924vw;
-  width: 16.015263vw;
-  height: 15.226414vw;
+  left: 5.625vw;
+  bottom: 18.02083vw;
+  width: 10.78125vw;
+  height: 10.78125vw;
   background-image: url("../images/impeller.svg");
 }
-
 .machine_mixer {
-  left: 4.824573vw;
-  top: 64.986673vw;
-  width: 12.35088vw;
-  height: 11.690748vw;
+  left: 17.5vw;
+  bottom: 20.26042vw;
+  width: 11.14583vw;
+  height: 6.35417vw;
   background-image: url("../images/mixer.svg");
 }
-
 .machine_pedal {
-  left: 7.778878vw;
-  top: 84.590774vw;
-  width: 7.441958vw;
-  height: 6.091514vw;
+  left: 27.70833vw;
+  bottom: 16.35417vw;
+  width: 7.34375vw;
+  height: 6.875vw;
   background-image: url("../images/pedal.svg");
 }
-
-.stain {
-  background-image: url("../images/stain-desktop.svg");
-}
-
 .machine_drip {
-  left: 11.522767vw;
-  top: 10.882986vw;
-  width: 6.954258vw;
-  height: 26.634655vw;
+  left: 7.39583vw;
+  bottom: 76.35417vw;
+  width: 9.73958vw;
+  height: 17.65625vw;
   background-image: url("../images/drip.svg");
 }
-
 .machine_dose {
-  left: 25.212795vw;
-  top: 12.613265vw;
-  width: 9.574398vw;
-  height: 8.774386vw;
+  left: 24.73958vw;
+  bottom: 79.27083vw;
+  width: 7.55208vw;
+  height: 10.15625vw;
   background-image: url("../images/dose.svg");
 }
-
 .machine_wave {
-  left: 8.197601vw;
-  top: 45.61829vw;
-  width: 18.604784vw;
-  height: 11.764867vw;
+  left: 15.41667vw;
+  bottom: 38.54167vw;
+  width: 14.94792vw;
+  height: 8.75vw;
   background-image: url("../images/wave.svg");
 }
-
 .machine_handle {
-  left: 31.777559vw;
-  top: 40.257557vw;
-  width: 10.444799vw;
-  height: 9.485778vw;
+  left: 22.86458vw;
+  bottom: 64.84375vw;
+  width: 11.25vw;
+  height: 10.26042vw;
   background-image: url("../images/handle.svg");
 }
-
 .machine_timer {
-  left: 48.516617vw;
-  top: 44.516397vw;
-  width: 10.96718vw;
-  height: 10.96775vw;
+  left: 5.625vw;
+  bottom: 38.125vw;
+  width: 9.27083vw;
+  height: 9.58333vw;
   background-image: url("../images/timer.svg");
 }
-
 .machine_flush {
-  left: 26.21276vw;
-  top: 63.813832vw;
-  width: 9.574398vw;
-  height: 6.373958vw;
+  left: 28.072917vw;
+  bottom: 26.82292vw;
+  width: 11.874997vw;
+  height: 12.5vw;
   background-image: url("../images/flush.svg");
 }
-
-.fluff {
-  background-image: url("../images/fluff-desktop.svg");
-}
-
 .machine_steam {
-  left: 61.426342vw;
-  top: 21.976617vw;
-  width: 15.147512vw;
-  height: 33.088036vw;
+  left: 59.73958vw;
+  bottom: 58.54167vw;
+  width: 11.14583vw;
+  height: 12.55208vw;
   background-image: url("../images/steam.svg");
 }
-
 .machine_heat {
-  left: 82.104116vw;
-  top: 29.804128vw;
-  width: 9.791957vw;
-  height: 6.391554vw;
+  left: 84.89583vw;
+  bottom: 62.70833vw;
+  width: 11.97917vw;
+  height: 11.97917vw;
   background-image: url("../images/heat.svg");
 }
-
 .machine_shutter {
-  left: 63.114393vw;
-  top: 53.044069vw;
-  width: 10.771296vw;
-  height: 9.572754vw;
+  left: 72.60417vw;
+  bottom: 51.19792vw;
+  width: 11.14583vw;
+  height: 8.75vw;
   background-image: url("../images/shutter.svg");
 }
-
 .machine_turbine {
-  left: 80.145749vw;
-  top: 47.146167vw;
-  width: 13.708832vw;
-  height: 13.708559vw;
+  left: 87.76042vw;
+  bottom: 39.42708vw;
+  width: 6.14583vw;
+  height: 11.35417vw;
   background-image: url("../images/turbine.svg");
 }
-
-.cloud {
-  background-image: url("../images/cloud-desktop.svg");
-}
-
 .machine_pressure {
-  left: 21.344399vw;
-  top: 33.745272vw;
-  width: 7.311266vw;
-  height: 6.510673vw;
+  left: 11.77083vw;
+  bottom: 50.67708vw;
+  width: 11.35417vw;
+  height: 10.78125vw;
   background-image: url("../images/pressure.svg");
 }
-
 .machine_seal {
-  left: 20.059653vw;
-  top: 52.257301vw;
-  width: 9.880905vw;
-  height: 7.08619vw;
+  left: 23.07292vw;
+  bottom: 29.58333vw;
+  width: 8.54167vw;
+  height: 10.10417vw;
   background-image: url("../images/seal.svg");
 }
-
 .machine_cooler {
-  left: 73.961011vw;
-  top: 31.361404vw;
-  width: 14.498344vw;
-  height: 18.278571vw;
+  left: 69.53125vw;
+  bottom: 50.05208vw;
+  width: 12.96875vw;
+  height: 16.35417vw;
   background-image: url("../images/cooler.svg");
 }
-
 .machine_lights {
-  left: 90.443327vw;
-  top: 30.083691vw;
-  width: 5.113675vw;
-  height: 7.833443vw;
+  left: 86.09375vw;
+  bottom: 66.77083vw;
+  width: 6.97917vw;
+  height: 8.4375vw;
   background-image: url("../images/lights.svg");
 }
-
 .machine_rollers {
-  left: 75.155956vw;
-  top: 55.406795vw;
-  width: 14.688017vw;
-  height: 10.187812vw;
+  left: 76.77083vw;
+  bottom: 30.52083vw;
+  width: 13.38542vw;
+  height: 8.17708vw;
   background-image: url("../images/rollers.svg");
 }
-
 .machine_release {
-  left: 6.083331vw;
-  top: 54.883847vw;
-  width: 7.833596vw;
-  height: 6.233158vw;
+  left: 85.46875vw;
+  bottom: 48.85417vw;
+  width: 8.17708vw;
+  height: 12.76042vw;
   background-image: url("../images/release.svg");
 }
-
 .footer {
-  background-image: url("../images/footer-desktop.svg");
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4vw var(--edge) 10vw;
+  overflow: hidden;
+  font-size: 2.5vw;
 }
-
-.foam_title {
-  left: 4.166667vw;
-  top: 6.25vw;
-  width: 44.270833vw;
-  font-size: 6.770833vw;
+.footer_link {
+  color: white;
+  text-decoration: none;
 }
-
-.foam_text {
-  left: 4.166667vw;
-  top: 31.25vw;
-  width: 35.9375vw;
-  font-size: 3.125vw;
+.footer_link:hover {
+  text-decoration: underline;
 }
-
-.stain_title {
-  left: 37.5vw;
-  top: 6.25vw;
-  width: 51.5625vw;
-  font-size: 7.8125vw;
+.footer::after {
+  content: "";
+  left: 0;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 115%;
+  height: 5.65vw;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--ink) 0 0.45vw,
+    var(--blue) 0.45vw 4.55vw,
+    var(--ink) 4.55vw 5vw,
+    var(--orange) 5vw 9.1vw
+  );
 }
-
-.fluff_title {
-  left: 4.166667vw;
-  top: 6.25vw;
-  width: 84.895833vw;
-  font-size: 7.8125vw;
-}
-
-.cloud_title {
-  left: 4.166667vw;
-  top: 6.25vw;
-  width: 84.895833vw;
-  font-size: 7.8125vw;
-}
-
-.cloud_text {
-  left: 4.166667vw;
-  top: 23.958333vw;
-  width: 84.895833vw;
-  font-size: 3.125vw;
-}
-/* Информация о проекте */
-
 .project_credits {
   display: grid;
   grid-template-columns: 1.4fr 1.2fr 1.2fr auto;
@@ -890,4 +456,893 @@ section .quality_check {
   color: #ffffff;
   font-size: 0.8em;
   text-transform: uppercase;
+}
+
+.particles,
+.quality_check {
+  display: none;
+}
+.hero {
+  isolation: isolate;
+}
+.hero .diagnostics {
+  z-index: -1;
+}
+.machine_pump {
+  background-size: 100% 100%;
+}
+.machine_pump::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url("../images/pump-rotor.svg") center/contain no-repeat;
+}
+.footer .footer_image {
+  position: absolute;
+  display: block;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5.65vw;
+  opacity: 0;
+  z-index: 1;
+}
+/* Трубы находятся за основным рисунком. Область наведения повторяет трассу. */
+.sprite,
+.progress {
+  pointer-events: none;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: block;
+}
+.sprite::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--scene) center/100% 100% no-repeat;
+}
+.sprite::before,
+.progress span {
+  position: absolute;
+  inset: 0;
+  background: var(--still) center/100% 100% no-repeat;
+  pointer-events: auto;
+}
+.hero .diagnostics {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  content: var(--still);
+}
+.sprite::before {
+  content: "";
+}
+.machine_drip::after {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  left: 1.55vw;
+  top: 19.8vw;
+  width: 6.9vw;
+  height: 10.3vw;
+  background: url("../images/drop.svg") center/contain no-repeat;
+}
+.hero .diagnostics {
+  --still: url("../images/pipe-line-1.svg");
+  --moving: url("../images/pipe-line-1-flow.svg");
+  clip-path: polygon(
+    50.725% 84.875%,
+    93.758% 84.875%,
+    93.758% 88.875%,
+    50.725% 88.875%,
+    50.725% 84.875%,
+    50.725% 84.875%,
+    48.125% 84.875%,
+    54.058% 84.875%,
+    54.058% 91.995%,
+    48.125% 91.995%,
+    48.125% 84.875%,
+    50.725% 84.875%,
+    48.125% 87.995%,
+    51.458% 87.995%,
+    51.458% 95.115%,
+    48.125% 95.115%,
+    48.125% 87.995%,
+    50.725% 84.875%,
+    85.312% 77.995%,
+    88.646% 77.995%,
+    88.646% 90.035%,
+    85.312% 90.035%,
+    85.312% 77.995%,
+    50.725% 84.875%,
+    85.312% 74.875%,
+    91.246% 74.875%,
+    91.246% 81.995%,
+    85.312% 81.995%,
+    85.312% 74.875%,
+    50.725% 84.875%,
+    87.913% 74.875%,
+    94.946% 74.875%,
+    94.946% 78.875%,
+    87.913% 78.875%,
+    87.913% 74.875%,
+    50.725% 84.875%
+  );
+}
+.pipe_sprite::before {
+  --still: url("../images/pipe-line-2.svg");
+  --moving: url("../images/pipe-line-2-flow.svg");
+  clip-path: polygon(
+    4.688% 45.25%,
+    30.677% 45.25%,
+    30.677% 49.25%,
+    4.688% 49.25%,
+    4.688% 45.25%,
+    4.688% 45.25%,
+    27.344% 45.25%,
+    33.698% 45.25%,
+    33.698% 52.875%,
+    27.344% 52.875%,
+    27.344% 45.25%,
+    4.688% 45.25%,
+    30.365% 48.875%,
+    33.698% 48.875%,
+    33.698% 80.75%,
+    30.365% 80.75%,
+    30.365% 48.875%,
+    4.688% 45.25%,
+    4.688% 68%,
+    33.698% 68%,
+    33.698% 72%,
+    4.688% 72%,
+    4.688% 68%,
+    4.688% 45.25%,
+    12.917% 45.25%,
+    16.25% 45.25%,
+    16.25% 72%,
+    12.917% 72%,
+    12.917% 45.25%,
+    4.688% 45.25%,
+    9.948% 73.625%,
+    33.698% 73.625%,
+    33.698% 77.625%,
+    9.948% 77.625%,
+    9.948% 73.625%,
+    4.688% 45.25%,
+    6.927% 73.625%,
+    13.281% 73.625%,
+    13.281% 81.25%,
+    6.927% 81.25%,
+    6.927% 73.625%,
+    4.688% 45.25%,
+    6.927% 77.25%,
+    10.26% 77.25%,
+    10.26% 90.438%,
+    6.927% 90.438%,
+    6.927% 77.25%,
+    4.688% 45.25%,
+    6.927% 86.438%,
+    13.438% 86.438%,
+    13.438% 94.25%,
+    6.927% 94.25%,
+    6.927% 86.438%,
+    4.688% 45.25%,
+    10.104% 90.25%,
+    33.958% 90.25%,
+    33.958% 94.25%,
+    10.104% 94.25%,
+    10.104% 90.25%,
+    4.688% 45.25%
+  );
+}
+.pipe_transition .progress {
+  aspect-ratio: 1920/1434;
+}
+.pipe_transition .progress span:nth-child(1) {
+  --still: url("../images/conveyor-line-1.svg");
+  --moving: url("../images/conveyor-line-1-flow.svg");
+  clip-path: polygon(
+    5.533% 48.067%,
+    41.067% 48.067%,
+    41.067% 52.53%,
+    5.533% 52.53%,
+    5.533% 48.067%,
+    5.533% 48.067%,
+    37.733% 48.067%,
+    43.767% 48.067%,
+    43.767% 56.145%,
+    37.733% 56.145%,
+    37.733% 48.067%,
+    5.533% 48.067%,
+    40.433% 51.682%,
+    43.767% 51.682%,
+    43.767% 68.999%,
+    40.433% 68.999%,
+    40.433% 51.682%,
+    5.533% 48.067%
+  );
+}
+.pipe_transition .progress span:nth-child(2) {
+  --still: url("../images/conveyor-line-2.svg");
+  --moving: url("../images/conveyor-line-2-flow.svg");
+  clip-path: polygon(
+    51.133% 44.05%,
+    92.967% 44.05%,
+    92.967% 48.513%,
+    51.133% 48.513%,
+    51.133% 44.05%,
+    51.133% 44.05%
+  );
+}
+.pipe_transition .progress span:nth-child(3) {
+  --still: url("../images/conveyor-line-3.svg");
+  --moving: url("../images/conveyor-line-3-flow.svg");
+  clip-path: polygon(
+    57.033% 74.711%,
+    86.167% 74.711%,
+    86.167% 79.174%,
+    57.033% 79.174%,
+    57.033% 74.711%,
+    57.033% 74.711%
+  );
+}
+.pipe_transition .progress span:nth-child(4) {
+  --still: url("../images/conveyor-line-4.svg");
+  --moving: url("../images/conveyor-line-4-flow.svg");
+  clip-path: polygon(
+    89.733% 62.929%,
+    93.067% 62.929%,
+    93.067% 89.35%,
+    89.733% 89.35%,
+    89.733% 62.929%,
+    89.733% 62.929%,
+    86.533% 84.887%,
+    93.067% 84.887%,
+    93.067% 94.304%,
+    86.533% 94.304%,
+    86.533% 84.887%,
+    89.733% 62.929%,
+    69.133% 89.841%,
+    89.867% 89.841%,
+    89.867% 94.304%,
+    69.133% 94.304%,
+    69.133% 89.841%,
+    89.733% 62.929%
+  );
+}
+.pipe_transition .progress span:nth-child(5) {
+  --still: url("../images/conveyor-line-5.svg");
+  --moving: url("../images/conveyor-line-5-flow.svg");
+  clip-path: polygon(
+    8.333% -0.937%,
+    11.667% -0.937%,
+    11.667% 17.718%,
+    8.333% 17.718%,
+    8.333% -0.937%,
+    8.333% -0.937%,
+    8.333% 13.255%,
+    14.667% 13.255%,
+    14.667% 21.735%,
+    8.333% 21.735%,
+    8.333% 13.255%,
+    8.333% -0.937%,
+    11.333% 17.272%,
+    31.067% 17.272%,
+    31.067% 21.735%,
+    11.333% 21.735%,
+    11.333% 17.272%,
+    8.333% -0.937%
+  );
+}
+.conveyor_sprite::before {
+  --still: url("../images/conveyor-line-6.svg");
+  --moving: url("../images/conveyor-line-6-flow.svg");
+  clip-path: polygon(
+    89.633% 3.615%,
+    92.967% 3.615%,
+    92.967% 53.199%,
+    89.633% 53.199%,
+    89.633% 3.615%,
+    89.633% 3.615%,
+    87.033% 48.736%,
+    92.967% 48.736%,
+    92.967% 56.681%,
+    87.033% 56.681%,
+    87.033% 48.736%,
+    89.633% 3.615%,
+    85.533% 52.218%,
+    90.367% 52.218%,
+    90.367% 56.681%,
+    85.533% 56.681%,
+    85.533% 52.218%,
+    89.633% 3.615%,
+    82.833% 52.218%,
+    88.867% 52.218%,
+    88.867% 60.296%,
+    82.833% 60.296%,
+    82.833% 52.218%,
+    89.633% 3.615%,
+    82.833% 55.833%,
+    86.167% 55.833%,
+    86.167% 87.476%,
+    82.833% 87.476%,
+    82.833% 55.833%,
+    89.633% 3.615%
+  );
+}
+.foam .progress {
+  aspect-ratio: 1920/1767;
+}
+.foam .progress span:nth-child(1) {
+  --still: url("../images/washing-machine-line-1.svg");
+  --moving: url("../images/washing-machine-line-1-flow.svg");
+  clip-path: polygon(
+    9.333% 54.692%,
+    23.267% 54.692%,
+    23.267% 58.314%,
+    9.333% 58.314%,
+    9.333% 54.692%,
+    9.333% 54.692%
+  );
+}
+.foam .progress span:nth-child(2) {
+  --still: url("../images/washing-machine-line-2.svg");
+  --moving: url("../images/washing-machine-line-2-flow.svg");
+  clip-path: polygon(
+    9.333% 72.729%,
+    50.267% 72.729%,
+    50.267% 76.351%,
+    9.333% 76.351%,
+    9.333% 72.729%,
+    9.333% 72.729%
+  );
+}
+.foam .progress span:nth-child(3) {
+  --still: url("../images/washing-machine-line-3.svg");
+  --moving: url("../images/washing-machine-line-3-flow.svg");
+  clip-path: polygon(
+    93.333% 5.143%,
+    96.667% 5.143%,
+    96.667% 96.018%,
+    93.333% 96.018%,
+    93.333% 5.143%,
+    93.333% 5.143%,
+    90.333% 92.396%,
+    96.667% 92.396%,
+    96.667% 99.278%,
+    90.333% 99.278%,
+    90.333% 92.396%,
+    93.333% 5.143%,
+    65.133% 95.656%,
+    93.667% 95.656%,
+    93.667% 99.278%,
+    65.133% 99.278%,
+    65.133% 95.656%,
+    93.333% 5.143%
+  );
+}
+.foam .progress span:nth-child(4) {
+  --still: url("../images/washing-machine-line-4.svg");
+  --moving: url("../images/washing-machine-line-4-flow.svg");
+  clip-path: polygon(
+    9.333% 44.912%,
+    14.667% 44.912%,
+    14.667% 50.707%,
+    9.333% 50.707%,
+    9.333% 44.912%,
+    9.333% 44.912%,
+    11.333% 44.912%,
+    25.467% 44.912%,
+    25.467% 48.534%,
+    11.333% 48.534%,
+    11.333% 44.912%,
+    9.333% 44.912%
+  );
+}
+.foam .progress span:nth-child(5) {
+  --still: url("../images/washing-machine-line-5.svg");
+  --moving: url("../images/washing-machine-line-5-flow.svg");
+  clip-path: polygon(
+    9.333% 47.085%,
+    12.667% 47.085%,
+    12.667% 87.325%,
+    9.333% 87.325%,
+    9.333% 47.085%,
+    9.333% 47.085%,
+    9.333% 83.703%,
+    15.667% 83.703%,
+    15.667% 90.585%,
+    9.333% 90.585%,
+    9.333% 83.703%,
+    9.333% 47.085%,
+    12.333% 86.963%,
+    29.667% 86.963%,
+    29.667% 90.585%,
+    12.333% 90.585%,
+    12.333% 86.963%,
+    9.333% 47.085%,
+    26.333% 83.269%,
+    33.067% 83.269%,
+    33.067% 90.585%,
+    26.333% 90.585%,
+    26.333% 83.269%,
+    9.333% 47.085%,
+    29.733% 60.125%,
+    33.067% 60.125%,
+    33.067% 86.891%,
+    29.733% 86.891%,
+    29.733% 60.125%,
+    9.333% 47.085%
+  );
+}
+.washer_sprite::before {
+  --still: url("../images/washing-machine-line-6.svg");
+  --moving: url("../images/washing-machine-line-6-flow.svg");
+  clip-path: polygon(
+    19.833% 47.411%,
+    23.167% 47.411%,
+    23.167% 63.203%,
+    19.833% 63.203%,
+    19.833% 47.411%,
+    19.833% 47.411%,
+    19.833% 44.912%,
+    25.467% 44.912%,
+    25.467% 51.033%,
+    19.833% 51.033%,
+    19.833% 44.912%,
+    19.833% 47.411%,
+    22.133% 44.912%,
+    30.767% 44.912%,
+    30.767% 48.534%,
+    22.133% 48.534%,
+    22.133% 44.912%,
+    19.833% 47.411%,
+    27.433% 44.912%,
+    33.067% 44.912%,
+    33.067% 51.033%,
+    27.433% 51.033%,
+    27.433% 44.912%,
+    19.833% 47.411%,
+    29.733% 47.411%,
+    33.067% 47.411%,
+    33.067% 59.943%,
+    29.733% 59.943%,
+    29.733% 47.411%,
+    19.833% 47.411%
+  );
+}
+.stain .progress {
+  aspect-ratio: 1920/1978;
+}
+.stain .progress span:nth-child(1) {
+  --still: url("../images/mop-line-1.svg");
+  --moving: url("../images/mop-line-1-flow.svg");
+  clip-path: polygon(
+    20.633% 15.854%,
+    30.167% 15.854%,
+    30.167% 19.09%,
+    20.633% 19.09%,
+    20.633% 15.854%,
+    20.633% 15.854%,
+    17.733% 15.854%,
+    23.967% 15.854%,
+    23.967% 21.905%,
+    17.733% 21.905%,
+    17.733% 15.854%,
+    20.633% 15.854%,
+    17.733% 18.669%,
+    21.067% 18.669%,
+    21.067% 26.467%,
+    17.733% 26.467%,
+    17.733% 18.669%,
+    20.633% 15.854%
+  );
+}
+.stain .progress span:nth-child(2) {
+  --still: url("../images/mop-line-2.svg");
+  --moving: url("../images/mop-line-2-flow.svg");
+  clip-path: polygon(
+    5.133% 37.792%,
+    30.167% 37.792%,
+    30.167% 41.027%,
+    5.133% 41.027%,
+    5.133% 37.792%,
+    5.133% 37.792%
+  );
+}
+.stain .progress span:nth-child(3) {
+  --still: url("../images/mop-line-3.svg");
+  --moving: url("../images/mop-line-3-flow.svg");
+  clip-path: polygon(
+    8.533% 56.72%,
+    32.667% 56.72%,
+    32.667% 59.956%,
+    8.533% 59.956%,
+    8.533% 56.72%,
+    8.533% 56.72%,
+    29.333% 53.808%,
+    35.667% 53.808%,
+    35.667% 59.956%,
+    29.333% 59.956%,
+    29.333% 53.808%,
+    8.533% 56.72%,
+    32.333% 45.46%,
+    35.667% 45.46%,
+    35.667% 57.043%,
+    32.333% 57.043%,
+    32.333% 45.46%,
+    8.533% 56.72%,
+    32.333% 42.548%,
+    38.667% 42.548%,
+    38.667% 48.696%,
+    32.333% 48.696%,
+    32.333% 42.548%,
+    8.533% 56.72%,
+    35.333% 42.548%,
+    44.467% 42.548%,
+    44.467% 45.784%,
+    35.333% 45.784%,
+    35.333% 42.548%,
+    8.533% 56.72%
+  );
+}
+.stain .progress span:nth-child(4) {
+  --still: url("../images/mop-line-4.svg");
+  --moving: url("../images/mop-line-4-flow.svg");
+  clip-path: polygon(
+    73.633% 86.326%,
+    91.667% 86.326%,
+    91.667% 89.561%,
+    73.633% 89.561%,
+    73.633% 86.326%,
+    73.633% 86.326%,
+    88.333% 83.219%,
+    94.867% 83.219%,
+    94.867% 89.561%,
+    88.333% 89.561%,
+    88.333% 83.219%,
+    73.633% 86.326%,
+    91.533% 66.912%,
+    94.867% 66.912%,
+    94.867% 86.455%,
+    91.533% 86.455%,
+    91.533% 66.912%,
+    73.633% 86.326%
+  );
+}
+.stain .progress span:nth-child(5) {
+  --still: url("../images/mop-line-5.svg");
+  --moving: url("../images/mop-line-5-flow.svg");
+  clip-path: polygon(
+    32.333% 53.905%,
+    35.667% 53.905%,
+    35.667% 68.692%,
+    32.333% 68.692%,
+    32.333% 53.905%,
+    32.333% 53.905%
+  );
+}
+.mop_sprite::before {
+  --still: url("../images/mop-line-6.svg");
+  --moving: url("../images/mop-line-6-flow.svg");
+  clip-path: polygon(
+    5.133% 8.186%,
+    27.367% 8.186%,
+    27.367% 11.422%,
+    5.133% 11.422%,
+    5.133% 8.186%,
+    5.133% 8.186%,
+    24.033% 8.186%,
+    30.167% 8.186%,
+    30.167% 14.14%,
+    24.033% 14.14%,
+    24.033% 8.186%,
+    5.133% 8.186%,
+    26.833% 10.904%,
+    30.167% 10.904%,
+    30.167% 46.366%,
+    26.833% 46.366%,
+    26.833% 10.904%,
+    5.133% 8.186%,
+    24.033% 43.13%,
+    30.167% 43.13%,
+    30.167% 48.987%,
+    24.033% 48.987%,
+    24.033% 43.13%,
+    5.133% 8.186%,
+    11.433% 45.751%,
+    27.367% 45.751%,
+    27.367% 48.987%,
+    11.433% 48.987%,
+    11.433% 45.751%,
+    5.133% 8.186%,
+    8.533% 45.751%,
+    14.767% 45.751%,
+    14.767% 51.802%,
+    8.533% 51.802%,
+    8.533% 45.751%,
+    5.133% 8.186%,
+    8.533% 48.566%,
+    11.867% 48.566%,
+    11.867% 59.956%,
+    8.533% 59.956%,
+    8.533% 48.566%,
+    5.133% 8.186%
+  );
+}
+.fluff .progress {
+  aspect-ratio: 1920/2016;
+}
+.fluff .progress span:nth-child(1) {
+  --still: url("../images/fan-line-1.svg");
+  --moving: url("../images/fan-line-1-flow.svg");
+  clip-path: polygon(
+    89.219% 3.125%,
+    92.552% 3.125%,
+    92.552% 94.097%,
+    89.219% 94.097%,
+    89.219% 3.125%,
+    89.219% 3.125%,
+    66.042% 24.405%,
+    92.552% 24.405%,
+    92.552% 27.579%,
+    66.042% 27.579%,
+    66.042% 24.405%,
+    89.219% 3.125%,
+    63.646% 24.405%,
+    69.375% 24.405%,
+    69.375% 29.861%,
+    63.646% 29.861%,
+    63.646% 24.405%,
+    89.219% 3.125%,
+    63.646% 26.687%,
+    66.979% 26.687%,
+    66.979% 49.901%,
+    63.646% 49.901%,
+    63.646% 26.687%,
+    89.219% 3.125%,
+    60.833% 46.726%,
+    66.979% 46.726%,
+    66.979% 52.431%,
+    60.833% 52.431%,
+    60.833% 46.726%,
+    89.219% 3.125%,
+    45.208% 49.256%,
+    64.167% 49.256%,
+    64.167% 52.431%,
+    45.208% 52.431%,
+    45.208% 49.256%,
+    89.219% 3.125%,
+    63.646% 36.706%,
+    92.552% 36.706%,
+    92.552% 39.881%,
+    63.646% 39.881%,
+    63.646% 36.706%,
+    89.219% 3.125%,
+    63.646% 45.784%,
+    92.552% 45.784%,
+    92.552% 48.958%,
+    63.646% 48.958%,
+    63.646% 45.784%,
+    89.219% 3.125%
+  );
+}
+.fan_sprite::before {
+  --still: url("../images/fan-line-2.svg");
+  --moving: url("../images/fan-line-2-flow.svg");
+  clip-path: polygon(
+    4.533% 66.698%,
+    7.867% 66.698%,
+    7.867% 94.73%,
+    4.533% 94.73%,
+    4.533% 66.698%,
+    4.533% 66.698%,
+    4.533% 91.556%,
+    10.567% 91.556%,
+    10.567% 97.302%,
+    4.533% 97.302%,
+    4.533% 91.556%,
+    4.533% 66.698%,
+    7.233% 94.127%,
+    29.267% 94.127%,
+    29.267% 97.302%,
+    7.233% 97.302%,
+    7.233% 94.127%,
+    4.533% 66.698%
+  );
+}
+.fluff .progress span:nth-child(n + 2) {
+  display: none;
+}
+.cloud .progress {
+  aspect-ratio: 1920/1920;
+}
+.cloud .progress span:nth-child(1) {
+  --still: url("../images/box-line-1.svg");
+  --moving: url("../images/box-line-1-flow.svg");
+  clip-path: polygon(
+    8.75% 50.938%,
+    19.479% 50.938%,
+    19.479% 54.271%,
+    8.75% 54.271%,
+    8.75% 50.938%,
+    8.75% 50.938%,
+    4.583% 50.938%,
+    12.083% 50.938%,
+    12.083% 58.438%,
+    4.583% 58.438%,
+    4.583% 50.938%,
+    8.75% 50.938%,
+    4.583% 55.104%,
+    7.917% 55.104%,
+    7.917% 81.354%,
+    4.583% 81.354%,
+    4.583% 55.104%,
+    8.75% 50.938%,
+    4.583% 78.021%,
+    11.562% 78.021%,
+    11.562% 85%,
+    4.583% 85%,
+    4.583% 78.021%,
+    8.75% 50.938%,
+    8.229% 81.667%,
+    17.292% 81.667%,
+    17.292% 85%,
+    8.229% 85%,
+    8.229% 81.667%,
+    8.75% 50.938%
+  );
+}
+.cloud .progress span:nth-child(2) {
+  --still: url("../images/box-line-2.svg");
+  --moving: url("../images/box-line-2-flow.svg");
+  clip-path: polygon(
+    61.354% 56.667%,
+    74.323% 56.667%,
+    74.323% 60%,
+    61.354% 60%,
+    61.354% 56.667%,
+    61.354% 56.667%,
+    70.99% 53.281%,
+    77.708% 53.281%,
+    77.708% 60%,
+    70.99% 60%,
+    70.99% 53.281%,
+    61.354% 56.667%,
+    74.375% 31.927%,
+    77.708% 31.927%,
+    77.708% 56.615%,
+    74.375% 56.615%,
+    74.375% 31.927%,
+    61.354% 56.667%,
+    74.375% 28.021%,
+    81.615% 28.021%,
+    81.615% 35.26%,
+    74.375% 35.26%,
+    74.375% 28.021%,
+    61.354% 56.667%,
+    78.281% 28.021%,
+    91.25% 28.021%,
+    91.25% 31.354%,
+    78.281% 31.354%,
+    78.281% 28.021%,
+    61.354% 56.667%,
+    87.917% 28.021%,
+    91.25% 28.021%,
+    91.25% 63.385%,
+    87.917% 63.385%,
+    87.917% 28.021%,
+    61.354% 56.667%,
+    84.271% 60.052%,
+    91.25% 60.052%,
+    91.25% 67.083%,
+    84.271% 67.083%,
+    84.271% 60.052%,
+    61.354% 56.667%,
+    72.031% 63.75%,
+    87.604% 63.75%,
+    87.604% 67.083%,
+    72.031% 67.083%,
+    72.031% 63.75%,
+    61.354% 56.667%
+  );
+}
+.box_sprite::before {
+  --still: url("../images/box-line-3.svg");
+  --moving: url("../images/box-line-3-flow.svg");
+  clip-path: polygon(
+    4.583% 34.271%,
+    16.25% 34.271%,
+    16.25% 37.604%,
+    4.583% 37.604%,
+    4.583% 34.271%,
+    4.583% 34.271%,
+    12.917% 34.271%,
+    19.479% 34.271%,
+    19.479% 40.833%,
+    12.917% 40.833%,
+    12.917% 34.271%,
+    4.583% 34.271%,
+    16.146% 37.5%,
+    19.479% 37.5%,
+    19.479% 60%,
+    16.146% 60%,
+    16.146% 37.5%,
+    4.583% 34.271%,
+    16.146% 56.667%,
+    22.083% 56.667%,
+    22.083% 62.604%,
+    16.146% 62.604%,
+    16.146% 56.667%,
+    4.583% 34.271%,
+    18.75% 59.271%,
+    29.01% 59.271%,
+    29.01% 62.604%,
+    18.75% 62.604%,
+    18.75% 59.271%,
+    4.583% 34.271%,
+    25.677% 59.271%,
+    29.01% 59.271%,
+    29.01% 67.031%,
+    25.677% 67.031%,
+    25.677% 59.271%,
+    4.583% 34.271%,
+    16.146% 47.917%,
+    38.385% 47.917%,
+    38.385% 51.25%,
+    16.146% 51.25%,
+    16.146% 47.917%,
+    4.583% 34.271%
+  );
+}
+.cloud .progress span:nth-child(n + 3) {
+  display: none;
+}
+
+.machine_pressure {
+  background-size: 100% 100%;
+}
+.machine_pressure::after {
+  content: "";
+  position: absolute;
+  width: 82.568807%;
+  aspect-ratio: 1;
+  left: 47.614679%;
+  top: 49.835749%;
+  translate: -50% -50%;
+  pointer-events: none;
+  background: url("../images/pressure-pointer.svg") center/contain no-repeat;
+}
+.machine_counter, .machine_heat, .machine_lever {
+  background-size: 400% 400%;
+}
+
+.foam .bubbles {
+  display: block;
+  position: absolute;
+  z-index: 2;
+  left: 17.5vw;
+  bottom: 6.302083vw;
+  width: 13.802083vw;
+  height: 8.020833vw;
+  content: url("../images/filter-still.svg");
+}
+
+/* Центр передней стенки коробки в координатах иллюстрации. */
+.cloud::after {
+  content: "OBION";
+  position: absolute;
+  z-index: 2;
+  left: 48.8185vw;
+  bottom: 33.2vw;
+  transform: translate(-50%, 50%);
+  color: var(--ink);
+  font: 800 7.6vw/1 Inter, sans-serif;
+  letter-spacing: -0.035em;
+  pointer-events: none;
 }

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 10765" preserveAspectRatio="none">
+  <style>
+    path { animation: light 9s ease-in-out infinite; }
+    @keyframes light {
+      0%, 8%, 46%, 54%, 92%, 100% {stroke:#fff}
+      24%, 30% {stroke:#fd4e03}
+      70%, 76% {stroke:#0154fd}
+    }
+    @media (prefers-reduced-motion: reduce) {path {animation:none}}
+  </style>
+  <path fill="none" stroke="white" stroke-width="10.368" stroke-linecap="round"
+        stroke-linejoin="round" d="M1878 1680V2968 Q1878 3034 1812 3034H108 Q42 3034 42 3100V4735 Q42 4801 108 4801H1812 Q1878 4801 1878 4867V6713 Q1878 6779 1812 6779H108 Q42 6779 42 6845V8729 Q42 8795 108 8795H1812 Q1878 8795 1878 8861V10649 Q1878 10715 1812 10715H960 M989 10686 L960 10715 L989 10744"/>
+</svg>

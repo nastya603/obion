@@ -1,0 +1,5 @@
+<svg viewBox="0 0 1920 1920" fill="none" xmlns="http://www.w3.org/2000/svg"><g>
+<path d="M342 1010H200C146.667 1010 120 1036.67 120 1090V1530C120 1576.67 143.333 1600 190 1600H300" stroke-width="62.976" stroke-linecap="round" stroke-linejoin="round" stroke="#172739"/>
+<path d="M342 1010H200C146.667 1010 120 1036.67 120 1090V1530C120 1576.67 143.333 1600 190 1600H300" stroke-width="42.24" stroke-linecap="round" stroke-linejoin="round" stroke="#4C687F"/>
+<path d="M342 1010H200C146.667 1010 120 1036.67 120 1090V1530C120 1576.67 143.333 1600 190 1600H300" stroke="white" opacity=".36" stroke-dasharray="32 66" stroke-width="9" stroke-linecap="round" class="flow"/></g>
+<style>.flow{animation:move 1.15s linear infinite}@keyframes move{to{stroke-dashoffset:-98}}</style></svg>

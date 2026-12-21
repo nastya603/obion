@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="336 1492 265 154"><style>
+ path {transform-origin: center; transform-box: fill-box; animation: wave 1.15s ease-in-out infinite;}
+ @keyframes wave {
+  0%, 100% {transform:scaleY(1);stroke:#90A8BD}
+  27% {transform:scaleY(.36);stroke:#FFF}
+  54% {transform:scaleY(1.13);stroke:#FF8847}
+  80% {transform:scaleY(1);stroke:#90A8BD}
+ }
+ @media(prefers-reduced-motion: reduce){path{animation:none}}
+ </style><path style="animation-delay:-0.75s" d="M414.721 1536V1601.28" stroke-width="10.368" stroke-linecap="round" stroke-linejoin="round" stroke="#90A8BD"/>
+<path style="animation-delay:-0.60s" d="M441.601 1536V1601.28" stroke-width="10.368" stroke-linecap="round" stroke-linejoin="round" stroke="#90A8BD"/>
+<path style="animation-delay:-0.45s" d="M468.48 1536V1601.28" stroke-width="10.368" stroke-linecap="round" stroke-linejoin="round" stroke="#90A8BD"/>
+<path style="animation-delay:-0.30s" d="M495.36 1536V1601.28" stroke-width="10.368" stroke-linecap="round" stroke-linejoin="round" stroke="#90A8BD"/>
+<path style="animation-delay:-0.15s" d="M522.24 1536V1601.28" stroke-width="10.368" stroke-linecap="round" stroke-linejoin="round" stroke="#90A8BD"/></svg>

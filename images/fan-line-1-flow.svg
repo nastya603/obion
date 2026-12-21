@@ -1,0 +1,5 @@
+<svg viewBox="0 0 1920 2016" fill="none" xmlns="http://www.w3.org/2000/svg"><g>
+<path d="M1745 95V1865M1745 524H1300C1269.33 524 1254 539.333 1254 570V974C1254 1008 1236 1025 1200 1025H900M1254 772H1745M1254 955H1745" stroke-width="62.976" stroke-linecap="round" stroke-linejoin="round" stroke="#172739"/>
+<path d="M1745 95V1865M1745 524H1300C1269.33 524 1254 539.333 1254 570V974C1254 1008 1236 1025 1200 1025H900M1254 772H1745M1254 955H1745" stroke-width="42.24" stroke-linecap="round" stroke-linejoin="round" stroke="#DD5617"/>
+<path d="M1745 95V1865M1745 524H1300C1269.33 524 1254 539.333 1254 570V974C1254 1008 1236 1025 1200 1025H900M1254 772H1745M1254 955H1745" stroke="white" opacity=".36" stroke-dasharray="32 66" stroke-width="9" stroke-linecap="round" class="flow"/></g>
+<style>.flow{animation:move 1.15s linear infinite}@keyframes move{to{stroke-dashoffset:-98}}</style></svg>
