@@ -138,12 +138,13 @@
   .machine_impeller:hover {
     animation-duration: 1s;
   }
-  .hero .diagnostics:hover {
-    content: var(--moving);
-  }
+  .hero .diagnostics:hover,
   .progress span:hover,
-  .sprite:hover::before {
-    background-image: var(--moving);
+  .sprite:hover::before,
+  .hero .pipe_sprite:hover::before {
+    /* Статичная труба остаётся под анимированной даже при медленной загрузке. */
+    background-image: var(--moving), var(--still);
+    background-size: 100% 100%, 100% 100%;
   }
   .machine_drip:hover::after {
     animation: water 1.15s ease-in-out infinite;
