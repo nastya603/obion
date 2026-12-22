@@ -13,7 +13,7 @@
 }
 @keyframes pack{0%,100%{transform:translateY(-95px) scale(0)}20%,35%{transform:translateY(0)}74%,92%{transform:translateY(439px)}96%{transform:translateY(439px) scale(0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
-.belt{animation:roll 1.15s linear infinite}
+.belt{animation:none}
 .reverse{animation-direction:reverse}
 @keyframes roll{to{transform:translateX(192px)}}</style><g>
 <g>
